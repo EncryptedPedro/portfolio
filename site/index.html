@@ -44,6 +44,7 @@ nav a{color:var(--ink);text-decoration:none;font-weight:500;min-height:44px;disp
 .top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 48px;align-items:last baseline;margin:30px 0 26px}
 h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em;margin-left:-.03em}
 .top p{font-size:19px;max-width:46ch;padding-bottom:6px}
+.top .me{align-self:first baseline;margin-top:22px}h2.me{font-size:24px}.top .me p{font-size:17px;max-width:62ch}@media(max-width:860px){.top div.me{margin-top:0}}
 #path{scroll-margin-top:24px;position:relative;height:clamp(380px,40vw,470px)}
 #path svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .go1{stroke-dasharray:1;animation:run 1.8s ease-out}@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
@@ -70,7 +71,9 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em;margin-left:-.03em}
 </nav>
 <header class="hero"><div class="in">
 <div class="top"><h1>Pedro Oliveira</h1>
-<p><span lang="en">I've worked in sports data at Stats Perform since 2016, now in quality control. Next is AgentOps: running cloud operations on Azure with AI agents.</span><span lang="pt">Trabalho em dados desportivos na Stats Perform desde 2016, hoje em controlo de qualidade. A seguir, AgentOps: operações cloud em Azure com agentes de IA.</span></p></div>
+<p><span lang="en">I've worked in sports data at Stats Perform since 2016, now in quality control. Next is AgentOps: running cloud operations on Azure with AI agents.</span><span lang="pt">Trabalho em dados desportivos na Stats Perform desde 2016, hoje em controlo de qualidade. A seguir, AgentOps: operações cloud em Azure com agentes de IA.</span></p>
+<h2 class="me" id="about"><span lang="en">About me</span><span lang="pt">Sobre mim</span></h2>
+<div class="me"><p><span lang="en">In short, I'd describe myself as curious, open-minded, competitive and introverted.</span><span lang="pt">De forma breve, descrevo-me como: curioso, open-minded, competitivo e introvertido.</span></p><p><span lang="en">I adapt to the circumstances and to the dynamics around me, while keeping to my moral and ethical limits. I rarely turn down a chance to grow.</span><span lang="pt">Adapto-me às circunstâncias e à dinâmica do meu ambiente, mantendo os meus limites morais e éticos. Raramente nego oportunidades de crescimento.</span></p><p><span lang="en">Off the clock I go for bike rides, play just about anything on PC and, now and then, come up with something absurd with Claude. I love cryptocurrencies and anything with revolutionary potential.</span><span lang="pt">Fora de horas dou voltas de bicicleta, jogo seja o que for no PC e, por vezes, invento qualquer coisa descabida com o Claude. Adoro criptomoedas e tudo o que tenha potencial revolucionário.</span></p></div></div>
 <div id="path"></div>
 <p class="cap"><span lang="en">My path as a branch graph: work is the main line, and each branch is something I learned alongside it. Select a point to read more.</span><span lang="pt">O meu percurso como um grafo de branches: o trabalho é a linha principal e cada ramo é algo que aprendi em paralelo. Escolhe um ponto para saberes mais.</span></p>
 </div></header>
@@ -213,8 +216,8 @@ footer p{margin-top:10px}.made{font-size:15px;opacity:.8}.pdf{font:600 15px Geis
 <style>
 @media print{:root{color-scheme:light!important}*{color:#000!important;background:none!important;box-shadow:none!important}
 body{font-size:9pt;line-height:1.35}nav,#path,.cap,.lab,.tip,.pdf,.made,.skip,.ph>svg,.go,#tools,#certificates .in>p{display:none!important}
-.band,.hero{padding:0!important}.in{max-width:none}h1{font-size:24pt}h2{font-size:14pt;margin-top:12pt}h3,.p.big h3,.next>h3{font-size:10.5pt}.top{margin:0;grid-template-columns:1fr;gap:4pt}.top p,.p p,.p.big p,.p .t{font-size:9pt;max-width:none;margin-top:2pt;padding:0}
-#list{margin-top:4pt}.p{grid-template-columns:28mm 1fr 40mm;gap:0 5mm;padding:5pt 0;break-inside:avoid}.role{grid-template-columns:28mm 1fr;gap:0 5mm;margin-top:6pt;break-inside:avoid}.role ul{margin-top:3pt;gap:2pt 6mm;grid-template-columns:1fr 1fr}
+.band,.hero{padding:0!important}.in{max-width:none}h1{font-size:24pt}h2{font-size:14pt;margin-top:12pt}h3,.p.big h3,.next>h3{font-size:10.5pt}.top .me{margin-top:4pt}h2.me{font-size:10.5pt}.top{margin:0;grid-template-columns:1fr;gap:4pt}.top p,.top .me p,.p p,.p.big p,.p .t,.p.big .t{font-size:9pt;max-width:none;margin-top:2pt;padding:0}
+#list{margin-top:4pt}.p time,.p.big time,.role time{padding:0}.p{grid-template-columns:34mm 1fr 40mm;gap:0 5mm;padding:5pt 0;break-inside:avoid}.role{grid-template-columns:34mm 1fr;gap:0 5mm;margin-top:6pt;break-inside:avoid}.role ul{margin-top:3pt;gap:2pt 6mm;grid-template-columns:1fr 1fr}
 .next{margin-top:8pt;padding:6pt 0 0;border-top-width:1px;break-inside:avoid}.ph{margin-top:5pt;grid-template-columns:1.2fr .8fr 1fr;gap:4mm}.ph h4{font-size:9.5pt}.ph ul,.ph .maybe{margin-top:3pt;gap:2pt 6pt;flex-direction:row}.ph button,.ph .maybe .likely{min-height:0;padding:0 4pt;font-size:8pt;border-width:1px}
 .c{margin-top:5pt;gap:6pt}.g1{border-width:1px;break-inside:avoid}.c .pro{grid-template-columns:1fr auto;padding:4pt 8pt}.c .pro b{font-size:10.5pt}.c i{font-size:8pt}.g1 p{display:none}.g1 div{padding:0 8pt 3pt;gap:0 8mm;grid-template-columns:1fr 1fr}.g1 div a{min-height:0;padding:2pt 0}
 footer a{font-size:10pt;min-height:0}footer h2{margin-top:10pt}footer p{margin-top:2pt}}
