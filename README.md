@@ -41,5 +41,5 @@ The workflow needs two repository secrets:
 | --- | --- |
 | `site/` | Everything that is published |
 | `scripts/check.mjs` | The quality checks |
-| `scripts/cv.sh` | Builds the downloadable PDF CVs from the page, on every deploy |
+| `cv/` | Builds the downloadable PDF CVs: `CV_EMAIL=me@example.com ./cv/make.sh` |
 | `.github/workflows/deploy.yml` | The pipeline |

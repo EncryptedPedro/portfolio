@@ -33,8 +33,6 @@ jobs:
       deployments: write
     steps:
       - uses: actions/checkout@v7
-      - name: Build the PDF CVs from the page
-        run: ./scripts/cv.sh
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
         with:

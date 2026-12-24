@@ -33,7 +33,7 @@ try { valid = JSON.parse(ld[1])['@type'] === 'Person'; } catch {}
 check('Structured data is valid', valid);
 
 // the files the page needs are there, within a size budget
-const budget = { 'site/index.html': 80, 'site/create-quest.js': 900, 'site/_headers': 5 };
+const budget = { 'site/index.html': 80, 'site/create-quest.js': 900, 'site/_headers': 5, 'site/Pedro-Oliveira-CV.pdf': 300, 'site/Pedro-Oliveira-CV-EN.pdf': 300 };
 for (const [file, kb] of Object.entries(budget)) {
   const size = existsSync(file) ? Math.ceil(statSync(file).size / 1024) : -1;
   check(`${file} within ${kb} KB`, size >= 0 && size <= kb, size < 0 ? 'missing' : `${size} KB`);
