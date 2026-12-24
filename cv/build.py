@@ -41,7 +41,7 @@ body=f'''<h1>Pedro Oliveira</h1>
 <h2>{t("Skills","Competências")}</h2>
 <p><b>{t("Operations","Operações")}:</b> {t("live monitoring, incident logging, escalation, first-line support, training","monitorização, registo de incidentes, escalation, primeira linha de suporte, formação")}</p>
 <p><b>{t("Technical","Técnicas")}:</b> Python, JavaScript, HTML, CSS, React, Flask, Git, GitHub Actions, LangChain</p>
-<p><b>{t("Languages","Línguas")}:</b> {t("Portuguese (native), English (used at work with clients)","Português (nativo), Inglês (usado no trabalho com clientes)")}</p>
+<p><b>{t("Languages","Línguas")}:</b> {t("Portuguese (native), English (C1, used at work with clients)","Português (nativo), Inglês (C1, usado no trabalho com clientes)")}</p>
 '''
 css='''@page{size:A4;margin:12mm 16mm}*{box-sizing:border-box}body{margin:0;font:10.5pt/1.4 Geist,system-ui,sans-serif;color:#141517}
 h1{font-size:25pt;letter-spacing:-.035em;line-height:1;margin:0;font-weight:600}.role{font-size:12.5pt;font-weight:600;color:#b83800;margin:5pt 0 4pt}
