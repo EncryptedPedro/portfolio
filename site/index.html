@@ -63,11 +63,11 @@ h1{grid-area:name;white-space:nowrap;font-size:clamp(44px,calc(13.5vw - 40px),12
 .rw ul{flex:none;width:var(--bw);display:grid;gap:10px;margin:0;padding:0;list-style:none}.rw li>:first-child{min-height:44px;padding:6px 14px;font-size:15px;font-weight:500;border-width:1.5px}
 .rw a:hover{text-decoration:underline;border-color:var(--hot)}
 .pl .bx{border-color:var(--hot)}.pl li>:first-child{border:1.5px dashed var(--hot)}.pl li>.on{border-style:solid;font-weight:600}.on small{font-size:15px;font-weight:400}.rw .on{gap:7px;white-space:nowrap}
-.on i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--hot);animation:pulse 1.8s ease-out infinite}
+.on i{flex:none;position:relative;width:10px;height:10px;border-radius:50%;background:var(--hot)}.on i::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;will-change:transform,opacity;animation:pulse 1.8s ease-out infinite}
 .rw li,.gw{position:relative}.gw{flex:none}.rw button{font-family:inherit;cursor:help;width:100%}.gw .tip{width:300px;left:calc(50% - 150px)}.gw .bx{width:var(--bw)}
 .tip{position:absolute;z-index:3;left:0;right:0;top:calc(100% + 8px);background:var(--ink);color:var(--hero);font-size:15px;line-height:1.4;padding:12px 14px;border-radius:8px;visibility:hidden;opacity:0;transition:opacity .12s}.tip b{display:block;margin-bottom:3px}
 .rw button:hover+.tip,.rw button:focus+.tip,.rw a:hover+.tip,.rw a:focus-visible+.tip{visibility:visible;opacity:1}#path:has(li>:hover,.bx:hover) button:focus:not(:hover)+.tip{visibility:hidden}
-@keyframes pulse{from{box-shadow:0 0 0 0 var(--hot)}70%,to{box-shadow:0 0 0 7px transparent}}
+@keyframes pulse{from{transform:scale(1);opacity:.55}70%,to{transform:scale(2.4);opacity:0}}
 .pl li>.likely{border:2px solid var(--hot);font-weight:600}.likely small,.yr small{font-size:15px;font-weight:400}.rw li>.yr{gap:0 8px;flex-wrap:wrap;align-content:center}.yr small{color:var(--mut)}
 .pl .goal{background:var(--hot);color:#141517;font-size:24px}
 .likely{white-space:nowrap}@media(max-width:1200px){.bx{font-size:17px;padding:10px 8px}.rw li>.on,.rw li>.likely{padding:6px;gap:0 6px;flex-wrap:wrap;align-content:center}}
