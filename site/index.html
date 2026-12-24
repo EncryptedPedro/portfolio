@@ -20,7 +20,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4.4vw,42px)}h3{font-size:24px}p{margin:0;text-wrap:pretty}
+h2{font-size:clamp(32px,4.4vw,42px)}h3{font-size:24px}p{margin:0;text-wrap:pretty}
 a{color:var(--link);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:3px}
 .band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
@@ -39,25 +39,25 @@ nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;bac
 .links{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none}.links a{flex:none;border-block:3px solid transparent}.home{gap:7px}.links a[aria-current]{border-bottom-color:var(--hot)}
 @supports (animation-timeline:scroll()){nav::after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--hot);transform-origin:0 0;animation:read linear both;animation-timeline:scroll(root)}@keyframes read{from{transform:scaleX(0)}}}
 nav a{color:var(--ink);text-decoration:none;font-weight:500;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
-#lang{flex:none;margin-left:auto;font:600 16px Geist,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:22px;cursor:pointer}
+#lang{flex:none;margin-left:auto;font:600 15px Geist,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:22px;cursor:pointer}
 #lang:hover{background:var(--ink);color:var(--hero)}
-.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 48px;align-items:end;margin:30px 0 26px}
-h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 48px;align-items:last baseline;margin:30px 0 26px}
+h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em;margin-left:-.03em}
 .top p{font-size:19px;max-width:46ch;padding-bottom:6px}
 #path{scroll-margin-top:24px;position:relative;height:clamp(380px,40vw,470px)}
 #path svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .go1{stroke-dasharray:1;animation:run 1.8s ease-out}@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.lane{position:absolute;left:0;transform:translateY(-50%);font-weight:600;font-size:16px}
+.lane{position:absolute;left:0;transform:translateY(-50%);font-weight:600;font-size:15px}
 .n{position:absolute;transform:translate(-50%,-14px);display:grid;justify-items:center;gap:6px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;line-height:1.2;text-align:center;width:var(--nw,112px)}
 .n i{width:28px;height:28px;border-radius:50%;background:var(--hero);border:6px solid var(--ink)}
 .n:hover i{border-color:var(--hot)}.n:hover{text-decoration:underline}
 .n.g{font-weight:600}.n.g i{background:var(--hot);border-color:var(--hot);box-shadow:0 0 0 7px var(--hero),0 0 0 10px var(--hot)}.n.g{gap:15px}
 .n.w{width:clamp(100px,calc(var(--nw,112px)*1.27),142px)}.n.up{transform:translate(-50%,calc(-100% + 14px))}.n.up i{order:2}
-.v .n{width:auto;display:block;transform:none;left:0!important;right:0;height:28px;margin-top:-14px}
-.v .n i{position:absolute;left:calc(var(--x) - 14px)}.v .n>span{position:absolute;left:47%;top:50%;transform:translateY(-50%);text-align:left;font-size:16px;width:53%}
+#path.v{margin-top:44px}.v .n{width:auto;display:block;transform:none;left:0!important;right:0;height:28px;margin-top:-14px}
+.v .n i{position:absolute;left:calc(var(--x) - 14px)}.v .n>span{position:absolute;left:47%;top:50%;transform:translateY(-50%);text-align:left;width:53%}
 .cap{font-size:15px;margin-top:44px;color:var(--mut);max-width:80ch}
 @media(max-width:955px){#path{height:600px}.cap{margin-top:20px}}
-@media(max-width:640px){.top{grid-template-columns:1fr}.links{gap:16px}nav a{font-size:16px}#lang{padding:0 11px}}
+@media(max-width:860px){.links{gap:16px;padding-right:28px;mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}.top{grid-template-columns:1fr}}@media(max-width:640px){#lang{padding:0 12px}}
 </style>
 <nav aria-label="Main"><div class="links">
 <a href="#path" class="home"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M2 15h13M4 15c5 0 3-10 8-10h2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="15" r="2.6" fill="var(--hot)"/></svg><span lang="en">Roadmap</span><span lang="pt">Roadmap</span></a>
@@ -76,28 +76,28 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
 </div></header>
 
 <style>
-.p{display:grid;grid-template-columns:150px minmax(0,1fr) 250px;gap:10px 36px;padding:30px 0;border-top:1px solid var(--line)}
+.p{display:grid;grid-template-columns:176px minmax(0,1fr) 236px;gap:10px 36px;padding:30px 0;border-top:1px solid var(--line)}
 .p:target h3{background:var(--hot);color:#141517;box-shadow:0 0 0 6px var(--hot);width:fit-content}
 #list{margin-top:32px}.p time{font-weight:600;color:var(--mut)}
-.p p{margin-top:10px;max-width:62ch}.p .t{color:var(--mut);font-size:16px;margin:0}.p .t b{display:block;color:var(--ink);font-weight:600}
+.p p{margin-top:10px;max-width:62ch}.p .t{color:var(--mut);margin:0}.p .t b{display:block;color:var(--ink);font-weight:600}
 .p .go{display:inline-flex;min-height:44px;align-items:center;font-weight:600}
-.p.big h3{font-size:36px}.p.big p{font-size:19px}
+.p.big h3{font-size:clamp(28px,3.4vw,32px)}.p.big p{font-size:19px}.p .t,.p.big .t{font-size:15px;padding-top:3px}.p time{padding-top:2px}.p.big time,.p.big .t{padding-top:7px}
 .lab{margin:18px 0 6px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;max-width:560px;font-size:15px}
 .lab figcaption,.lab label{font-weight:600;display:flex;justify-content:space-between;gap:12px;margin-bottom:10px}
 .lab p{font-size:15px!important;margin-top:10px}.lab p b{font-size:26px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .play button{font:600 17px Geist,system-ui,sans-serif;min-height:48px;padding:0 24px;border:0;border-radius:24px;background:var(--hot);color:#141517;cursor:pointer}.play button:hover{background:var(--ink);color:var(--bg)}
 #task{margin-top:16px;padding-top:4px;border-top:1px solid var(--line)}.lab #task p b{font-size:17px;letter-spacing:0}.row{display:flex;align-items:center;gap:14px;margin-top:12px}.row .ui-button{border-radius:8px;background:var(--ink);color:var(--bg);min-height:44px}
 .bar{display:grid;grid-template-columns:76px minmax(0,1fr) 38px;gap:10px;align-items:center;margin-top:5px}.bar i{height:12px;background:linear-gradient(var(--hot) 0 0) 0/var(--w) 100% no-repeat,var(--line);border-radius:3px}.bar b{font-weight:500;font-variant-numeric:tabular-nums;text-align:right}
-@media(max-width:860px){.p{grid-template-columns:1fr;gap:6px}.p .t{margin-top:8px}}
+@media(max-width:860px){.p{grid-template-columns:1fr;gap:6px}.p .t,.p.big .t{margin-top:8px;padding-top:0}.p time,.p.big time{padding-top:0}}
 </style>
 <main>
 <section class="band" id="projects"><div class="in">
 <h2><span lang="en">Projects, newest first</span><span lang="pt">Projetos, do mais recente ao mais antigo</span></h2>
 <div id="list">
-<article class="p big" id="quest"><time><span lang="en">Dec 2026</span><span lang="pt">Dez 2026</span></time><div><h3><span lang="en">Create Quest</span><span lang="pt">Create Quest</span></h3><p><span lang="en">A fantasy RPG that lives in the corner of a web page. Real-time fights, raids, talents and gear across 60 levels, in a single JavaScript file with no dependencies. It runs isolated from the page it sits on, and a seeded combat simulator gives the same result every time, so balance changes can be compared fairly. It was a fun side project with one goal: the gamification of monotonous processes.</span><span lang="pt">Um RPG de fantasia que vive no canto de uma página web. Combates em tempo real, raids, talentos e equipamento ao longo de 60 níveis, num único ficheiro JavaScript sem dependências. Corre isolado da página onde está, e um simulador de combate com seed dá sempre o mesmo resultado, para comparar mudanças de equilíbrio de forma justa. Foi um side project feito por diversão, com um objetivo: a gamification de processos monótonos.</span></p><div class="lab play" id="play"><button id="launch" type="button"><span lang="en">Launch game</span><span lang="pt">Jogar agora</span></button><p id="pnote" aria-live="polite"><span lang="en">Opens in the corner of this page, about 0.4 MB. Your progress stays in this browser.</span><span lang="pt">Abre no canto desta página, cerca de 0,4 MB. O teu progresso fica neste browser.</span></p><div id="task" hidden><p><b><span lang="en">A monotonous task</span><span lang="pt">Uma tarefa monótona</span></b></p><p><span lang="en">Press Create, again and again. Each one gives your hero 5 energy to fight with.</span><span lang="pt">Carrega em Create, uma e outra vez. Cada um dá ao teu herói 5 de energia para combater.</span></p><div class="row"><button id="create" class="ui-button" type="button"><span class="ui-button-text ui-c">Create</span></button><span id="msgs" class="ui-messages"></span></div></div></div></div><p class="t"><b>JavaScript, Shadow DOM, IndexedDB</b><span lang="en">Fun side project, built with Claude</span><span lang="pt">Side project por diversão, feito com o Claude</span></p></article>
-<article class="p" id="pipeline"><time><span lang="en">Dec 2026</span><span lang="pt">Dez 2026</span></time><div><h3><span lang="en">CI/CD pipeline for this site</span><span lang="pt">Pipeline CI/CD deste site</span></h3><p><span lang="en">Every change to this page goes through GitHub. Eight automatic checks look for broken links, missing translations and files that are too heavy. If one fails, nothing is published. If all pass, the new version goes live on its own.</span><span lang="pt">Cada alteração a esta página passa pelo GitHub. Oito verificações automáticas procuram links partidos, traduções em falta e ficheiros demasiado pesados. Se uma falhar, nada é publicado. Se todas passarem, a nova versão fica online sozinha.</span></p><a class="go" style="margin-right:20px" href="https://github.com/EncryptedPedro/portfolio"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a> <a class="go" href="https://github.com/EncryptedPedro/portfolio/actions"><span lang="en">See every run</span><span lang="pt">Ver todas as execuções</span></a></div><p class="t"><b>GitHub Actions, Cloudflare Pages</b><span lang="en">Own project, built with Claude</span><span lang="pt">Projeto próprio, feito com o Claude</span></p></article>
+<article class="p big" id="quest"><time><span lang="en">Dec 2026</span><span lang="pt">Dez 2026</span></time><div><h3><span lang="en">Create Quest</span><span lang="pt">Create Quest</span></h3><p><span lang="en">A fantasy RPG that lives in the corner of a web page. Real-time fights, raids, talents and gear across 60 levels, in a single JavaScript file with no dependencies. It runs isolated from the page it sits on, and a seeded combat simulator gives the same result every time, so balance changes can be compared fairly. It was a fun side project with one goal: the gamification of monotonous processes.</span><span lang="pt">Um RPG de fantasia que vive no canto de uma página web. Combates em tempo real, raids, talentos e equipamento ao longo de 60 níveis, num único ficheiro JavaScript sem dependências. Corre isolado da página onde está, e um simulador de combate com seed dá sempre o mesmo resultado, para comparar mudanças de equilíbrio de forma justa. Foi um side project feito por diversão, com um objetivo: a gamification de processos monótonos.</span></p><div class="lab play" id="play"><button id="launch" type="button"><span lang="en">Launch game</span><span lang="pt">Jogar agora</span></button><p id="pnote" aria-live="polite"><span lang="en">Opens in the corner of this page, about 0.4 MB. Your progress stays in this browser.</span><span lang="pt">Abre no canto desta página, cerca de 0,4 MB. O teu progresso fica neste browser.</span></p><div id="task" hidden><p><b><span lang="en">A monotonous task</span><span lang="pt">Uma tarefa monótona</span></b></p><p><span lang="en">Press Create, again and again. Each one gives your hero 5 energy to fight with.</span><span lang="pt">Carrega em Create, uma e outra vez. Cada um dá ao teu herói 5 de energia para combater.</span></p><div class="row"><button id="create" class="ui-button" type="button"><span class="ui-button-text ui-c">Create</span></button><span id="msgs" class="ui-messages"></span></div></div></div></div><p class="t"><b>JavaScript, Shadow DOM, IndexedDB</b><span lang="en">Fun side project, built with Claude</span><span lang="pt">Side project por diversão, feito com o Claude</span></p></article>
+<article class="p" id="pipeline"><time><span lang="en">Dec 2026</span><span lang="pt">Dez 2026</span></time><div><h3><span lang="en">CI/CD pipeline for this site</span><span lang="pt">Pipeline CI/CD deste site</span></h3><p><span lang="en">Every change to this page goes through GitHub. Eight automatic checks look for broken links, missing translations and files that are too heavy. If one fails, nothing is published. If all pass, the new version goes live on its own.</span><span lang="pt">Cada alteração a esta página passa pelo GitHub. Oito verificações automáticas procuram links partidos, traduções em falta e ficheiros demasiado pesados. Se uma falhar, nada é publicado. Se todas passarem, a nova versão fica online sozinha.</span></p><a class="go" style="margin-right:20px" href="https://github.com/EncryptedPedro/portfolio"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a> <a class="go" href="https://github.com/EncryptedPedro/portfolio/actions"><span lang="en">See runs</span><span lang="pt">Ver execuções</span></a></div><p class="t"><b>GitHub Actions, Cloudflare Pages</b><span lang="en">Own project, built with Claude</span><span lang="pt">Projeto próprio, feito com o Claude</span></p></article>
 <article class="p" id="llm"><time><span lang="en">Up to Jul 2026</span><span lang="pt">Até jul 2026</span></time><div><h3><span lang="en">AI agents and LLM fine-tuning</span><span lang="pt">Agentes de IA e fine-tuning de LLMs</span></h3><p><span lang="en">Hands-on notebooks on what sits underneath an agent: tool use, memory, routing between several agents and retrieval over private documents. Also fine-tuning with LoRA, QLoRA and DPO.</span><span lang="pt">Notebooks práticos sobre o que está por baixo de um agente: uso de ferramentas, memória, encaminhamento entre vários agentes e pesquisa em documentos privados. Também fine-tuning com LoRA, QLoRA e DPO.</span></p></div><p class="t"><b>Python</b><span lang="en">Course labs, private repository</span><span lang="pt">Laboratórios de curso, repositório privado</span></p></article>
-<article class="p" id="emotion"><time><span lang="en">Jun 2025</span><span lang="pt">Jun 2025</span></time><div><h3><span lang="en">Emotion detector</span><span lang="pt">Detetor de emoções</span></h3><p><span lang="en">A web app that scores a sentence for anger, disgust, fear, joy and sadness and names the dominant one. Includes error handling and unit tests.</span><span lang="pt">App web que avalia numa frase a raiva, repulsa, medo, alegria e tristeza e indica a dominante. Com tratamento de erros e testes unitários.</span></p><a class="go" href="https://github.com/EncryptedPedro/oaqjp-final-project-emb-ai"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a><figure class="lab"><figcaption><span lang="en">Real output for “I think I am having fun”</span><span lang="pt">Resultado real para “I think I am having fun”</span></figcaption><div class="bar"><span><span lang="en">joy</span><span lang="pt">alegria</span></span><i style="--w:87.7%"></i><b>0.88</b></div><div class="bar"><span><span lang="en">sadness</span><span lang="pt">tristeza</span></span><i style="--w:6.2%"></i><b>0.06</b></div><div class="bar"><span><span lang="en">anger</span><span lang="pt">raiva</span></span><i style="--w:2.9%"></i><b>0.03</b></div><div class="bar"><span><span lang="en">fear</span><span lang="pt">medo</span></span><i style="--w:2.8%"></i><b>0.03</b></div><div class="bar"><span><span lang="en">disgust</span><span lang="pt">repulsa</span></span><i style="--w:0.7%"></i><b>0.01</b></div><p><span lang="en">5 of 5 unit tests passing. Pylint score raised from 7.73 to 10.</span><span lang="pt">5 de 5 testes unitários a passar. Nota do Pylint subiu de 7,73 para 10.</span></p></figure></div><p class="t"><b>Python, Flask, Watson NLP</b><span lang="en">Course final project</span><span lang="pt">Projeto final de curso</span></p></article>
+<article class="p" id="emotion"><time><span lang="en">Jun 2025</span><span lang="pt">Jun 2025</span></time><div><h3><span lang="en">Emotion detector</span><span lang="pt">Detetor de emoções</span></h3><p><span lang="en">A web app that scores a sentence for anger, disgust, fear, joy and sadness and names the dominant one. Includes error handling and unit tests.</span><span lang="pt">App web que avalia numa frase a raiva, repulsa, medo, alegria e tristeza e indica a dominante. Com tratamento de erros e testes unitários.</span></p><a class="go" href="https://github.com/EncryptedPedro/oaqjp-final-project-emb-ai"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a><figure class="lab"><figcaption><span lang="en">Real output for “I think I am having fun”</span><span lang="pt">Resultado real para “I think I am having fun”</span></figcaption><div class="bar"><span><span lang="en">joy</span><span lang="pt">alegria</span></span><i style="--w:87.7%"></i><b><span lang="en">0.88</span><span lang="pt">0,88</span></b></div><div class="bar"><span><span lang="en">sadness</span><span lang="pt">tristeza</span></span><i style="--w:6.2%"></i><b><span lang="en">0.06</span><span lang="pt">0,06</span></b></div><div class="bar"><span><span lang="en">anger</span><span lang="pt">raiva</span></span><i style="--w:2.9%"></i><b><span lang="en">0.03</span><span lang="pt">0,03</span></b></div><div class="bar"><span><span lang="en">fear</span><span lang="pt">medo</span></span><i style="--w:2.8%"></i><b><span lang="en">0.03</span><span lang="pt">0,03</span></b></div><div class="bar"><span><span lang="en">disgust</span><span lang="pt">repulsa</span></span><i style="--w:0.7%"></i><b><span lang="en">0.01</span><span lang="pt">0,01</span></b></div><p><span lang="en">5 of 5 unit tests passing. Pylint score raised from 7.73 to 10.</span><span lang="pt">5 de 5 testes unitários a passar. Nota do Pylint subiu de 7,73 para 10.</span></p></figure></div><p class="t"><b>Python, Flask, Watson NLP</b><span lang="en">Course final project</span><span lang="pt">Projeto final de curso</span></p></article>
 <article class="p" id="bots"><time><span lang="en">Mar 2025</span><span lang="pt">Mar 2025</span></time><div><h3><span lang="en">Human Benchmark bots</span><span lang="pt">Bots para o Human Benchmark</span></h3><p><span lang="en">Two scripts that play the reaction and sequence memory tests on humanbenchmark.com by reading pixels on the screen and clicking.</span><span lang="pt">Dois scripts que jogam os testes de reação e de memória do humanbenchmark.com, a ler píxeis do ecrã e a clicar.</span></p><a class="go" href="https://github.com/EncryptedPedro/little-python"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a></div><p class="t"><b>Python, PyAutoGUI</b><span lang="en">Own project</span><span lang="pt">Projeto próprio</span></p></article>
 <article class="p" id="booking"><time><span lang="en">Feb 2025</span><span lang="pt">Fev 2025</span></time><div><h3><span lang="en">Restaurant table booking</span><span lang="pt">Reserva de mesas de restaurante</span></h3><p><span lang="en">A restaurant site with a booking form. Available times update with the chosen date, the form stays locked until it is complete, and entries persist as you move around the site.</span><span lang="pt">Site de restaurante com formulário de reservas. Os horários mudam com a data escolhida, o envio só abre com tudo preenchido e os dados mantêm-se ao navegar.</span></p><a class="go" href="https://github.com/EncryptedPedro/capstone"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a></div><p class="t"><b>React, React Router</b><span lang="en">Course capstone</span><span lang="pt">Projeto final de curso</span></p></article>
 <article class="p" id="react"><time><span lang="en">Sep to Nov 2024</span><span lang="pt">Set a nov 2024</span></time><div><h3><span lang="en">React exercises</span><span lang="pt">Exercícios de React</span></h3><p><span lang="en">Where I started: a calculator, hooks, context, forms, fetching data and tests, then a small portfolio page.</span><span lang="pt">Onde comecei: uma calculadora, hooks, context, formulários, pedidos de dados e testes, e depois uma pequena página de portfólio.</span></p><a class="go" href="https://github.com/EncryptedPedro/React-Adv"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a></div><p class="t"><b>React, CSS</b><span lang="en">Course exercises</span><span lang="pt">Exercícios de curso</span></p></article>
@@ -106,11 +106,11 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
 
 <style>
 #experience{background:var(--hot);color:#141517}
-.role{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 36px;margin-top:30px}.role time{font-weight:600;padding-top:3px}.role p{margin-top:4px}
+.role{display:grid;grid-template-columns:176px minmax(0,1fr);gap:8px 36px;margin-top:32px}.role time{font-weight:600;padding-top:2px}.role p{margin-top:4px}
 .role ul{margin:14px 0 0;padding-left:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 44px}
-.next{margin-top:44px;padding:32px 0 56px;border-top:2px solid #141517}.next>h3{font-size:30px}.next>p{margin-top:10px;max-width:72ch}
+.next{margin-top:44px;padding:32px 0 28px;border-top:2px solid #141517}.next>h3{font-size:clamp(28px,3.4vw,32px)}.next>p{margin-top:10px;max-width:72ch}
 .ph{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.85fr) minmax(0,1.05fr);gap:28px 36px;margin:28px 0 0;padding:0;list-style:none}
-.ph h4{margin:0;font-size:20px;font-weight:600;letter-spacing:-.015em}.ph p{margin-top:4px}
+.ph h4{margin:0;font-size:19px;font-weight:600;letter-spacing:-.015em}.ph p{margin-top:4px}
 .ph ul{display:flex;flex-wrap:wrap;gap:24px 34px;list-style:none;margin:14px 0 0;padding:0}
 .ph ul{position:relative}
 .ph{position:relative}.ph>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
@@ -118,21 +118,21 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
 .ph button:hover,.ph button:focus{background:#fff;color:#141517}.ph button:focus-visible{outline-color:#141517}
 .tip{position:absolute;z-index:2;left:0;right:0;top:calc(100% + 8px);background:#141517;color:#fff;font-size:15px;line-height:1.4;padding:12px 14px;border-radius:8px;visibility:hidden;opacity:0;transition:opacity .12s}
 .ph .maybe{gap:12px}.ph .maybe button{background:transparent;color:#141517;border-style:dashed}.ph .maybe button:hover,.ph .maybe button:focus{background:#fff}
-.ph .maybe .likely{background:#fff;border-style:solid;font-size:17px;padding:7px 15px;border-radius:22px}.ph .maybe .likely:hover,.ph .maybe .likely:focus{background:#141517;color:#fff}.ph .maybe{align-items:center}
+.ph .maybe .likely{background:#fff;border-style:solid;font-size:17px;padding:6px 15px;border-radius:22px}.ph .maybe .likely:hover,.ph .maybe .likely:focus{background:#141517;color:#fff}.ph .maybe{align-items:center}
 @media(min-width:1061px){.ph .maybe{flex-direction:column;align-items:flex-start}}
 .tip b{display:block;margin-bottom:3px}
 .ph button:hover+.tip,.ph button:focus+.tip{visibility:visible;opacity:1}
 .ph ul:has(button:hover) button:focus:not(:hover)+.tip{visibility:hidden}
 @media(pointer:coarse){.ph button{min-height:44px;border-radius:22px}}
 @media(max-width:1060px){.ph{grid-template-columns:1fr}}
-@media(max-width:760px){.role,.role ul{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.role ul{grid-template-columns:minmax(0,1fr)}}@media(max-width:860px){.role{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="experience"><div class="in">
 <h2><span lang="en">Experience and direction</span><span lang="pt">Experiência e rumo</span></h2>
 <div class="role"><time><span lang="en">Nov 2020 to present</span><span lang="pt">Nov 2020 até hoje</span></time><div><h3>Quality Control Administrator</h3><p>Stats Perform (Runningball), Aveiro</p><ul>
 <li><span lang="en">Watch live data on several platforms at once and judge its quality against set metrics.</span><span lang="pt">Acompanhar dados em direto em várias plataformas e avaliar a qualidade com métricas definidas.</span></li>
 <li><span lang="en">Open investigations when something looks wrong, and communicate with clients in English.</span><span lang="pt">Abrir investigações quando algo parece errado e comunicar com clientes em inglês.</span></li>
-<li><span lang="en">Follow standard procedures in an ISO 9001:2015 certified company.</span><span lang="pt">Seguir procedimentos normalizados numa empresa com certificação ISO 9001:2015.</span></li>
+<li><span lang="en">Follow standard procedures in an ISO 9001:2015 certified company.</span><span lang="pt">Seguir procedimentos normalizados numa empresa com certificação ISO 9001:2015.</span></li>
 <li><span lang="en">Prioritise under pressure in a 24/7 operation, nights and weekends included.</span><span lang="pt">Definir prioridades sob pressão numa operação 24/7, com noites e fins de semana.</span></li>
 </ul></div></div>
 <div class="role"><time><span lang="en">Mar 2016 to Nov 2020</span><span lang="pt">Mar 2016 a nov 2020</span></time><div><h3>Supporter / Scout Multi-sports</h3><p>Stats Perform</p></div></div>
@@ -146,16 +146,16 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
 </div></section>
 
 <style>
-.c{display:grid;gap:22px;margin-top:24px}
+.c{display:grid;gap:24px;margin-top:32px}
 .g1{border:2px solid var(--deep);border-radius:8px;overflow:hidden}
 .c a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;color:var(--ink);text-decoration:none}
 .c a:focus-visible{outline-offset:-4px}
-.c a:hover b{text-decoration:underline}.c b{font-weight:500}.c i{font-style:normal;color:var(--mut);font-size:16px}
+.c a:hover b{text-decoration:underline}.c b{font-weight:500}.c i{font-style:normal;color:var(--mut);font-size:15px}
 .c .pro{background:var(--deep);color:#fff;padding:22px 24px}
 .c .pro b{font-size:24px;font-weight:600;letter-spacing:-.025em;line-height:1.15}.c .pro i{color:#fff}
 .g1 p{padding:18px 24px 8px;font-weight:600}
 .g1 div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;padding:0 24px 10px}
-.g1 div a{min-height:56px;padding:10px 0;border-top:1px solid var(--line)}
+.g1 div a:last-child:nth-child(odd){grid-column:1/-1}.g1 div a{min-height:56px;padding:10px 0;border-top:1px solid var(--line)}
 @media(max-width:760px){.g1 div{grid-template-columns:1fr;padding-inline:16px}.g1 p{padding-inline:16px}.c .pro{grid-template-columns:1fr;gap:8px;padding:20px 16px}}
 </style>
 <section class="band" id="certificates"><div class="in">
@@ -185,7 +185,7 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
 </div></section>
 
 <style>
-.s{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:28px}
+.s{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px;margin-top:32px}
 .s ul{list-style:none;margin:12px 0 0;padding:0}.s li{padding:9px 0;border-top:1px solid var(--line)}
 @media(max-width:760px){.s{grid-template-columns:1fr}}
 </style>
@@ -198,8 +198,8 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
 </main>
 
 <style>
-footer{background:var(--deep);color:#fff}footer a{color:#fff;font-size:clamp(16px,5.4vw,22px);font-weight:600;display:inline-flex;min-height:44px;align-items:center}
-footer p{margin-top:10px}.made{font-size:15px;opacity:.8}.pdf{font:600 16px Geist,system-ui,sans-serif;min-height:44px;padding:0 18px;border:2px solid #fff;border-radius:22px;background:none;color:#fff;cursor:pointer}.pdf:hover{background:#fff;color:#141517}
+footer{background:var(--deep);color:#fff}footer a{color:#fff;font-size:clamp(17px,5.6vw,24px);font-weight:600;display:inline-flex;min-height:44px;align-items:center}
+footer p{margin-top:10px}.made{font-size:15px;opacity:.8}.pdf{font:600 15px Geist,system-ui,sans-serif;min-height:44px;padding:0 18px;border:2px solid #fff;border-radius:22px;background:none;color:#fff;cursor:pointer}.pdf:hover{background:#fff;color:#141517}
 </style>
 <footer class="band" id="contact"><div class="in">
 <h2><span lang="en">Get in touch</span><span lang="pt">Fala comigo</span></h2>
@@ -236,7 +236,7 @@ const B=[{y:14,a:28,b:33.5,c:88,d:92},{y:38,a:41,b:48,c:59.5,d:64.5},{y:62,a:64,
 let first=true;
 function draw(){
   const w=path.clientWidth,h=path.clientHeight,v=w<860,M=86;
-  const lane=y=>v?6+(M-y)/72*30:y;
+  const lane=y=>v?7+(M-y)/72*30:y;
   const at=(x,y)=>v?[lane(y)/100*w,(x-12)/85*h]:[x/100*w,y/100*h];
   const q=(x,y)=>at(x,y).join(' ');
   const bend=(x1,y1,x2,y2)=>`C${q((x1+x2)/2,y1)} ${q((x1+x2)/2,y2)} ${q(x2,y2)}`;
