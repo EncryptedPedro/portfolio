@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pedro Oliveira portfolio</title>
+<meta name="description" content="Pedro Oliveira: in sports data since 2016, moving into AgentOps on Azure. Projects in Python, React and AI.">
+<link rel="canonical" href="https://encryptedpedro.pages.dev/">
+<meta property="og:type" content="profile"><meta property="og:title" content="Pedro Oliveira"><meta property="og:url" content="https://encryptedpedro.pages.dev/">
+<meta property="og:description" content="Sports data since 2016. Next: AgentOps on Azure. Projects, experience and certificates.">
+<meta name="theme-color" content="#e4e6e9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141517" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141517'/%3E%3Cpath d='M7 23h18M9 23c5 0 4-13 9-13h2' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='10' r='4' fill='%23ff4f00'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Pedro Oliveira","url":"https://encryptedpedro.pages.dev/","jobTitle":"Quality Control Administrator","worksFor":{"@type":"Organization","name":"Stats Perform"},"address":{"@type":"PostalAddress","addressLocality":"Aveiro","addressCountry":"PT"},"sameAs":["https://www.linkedin.com/in/encryptedpedro/","https://github.com/EncryptedPedro"]}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--hero:light-dark(#e4e6e9,#141517);--hot:#ff4f00;--deep:light-dark(#141517,#2b2e33);--bg:light-dark(#fff,#1b1d20);--ink:light-dark(#141517,#f1f2f4);--mut:light-dark(#555a61,#a9aeb6);--line:light-dark(#d3d6da,#373b41);--link:light-dark(#b83800,#ff9464)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,42px)}h3{font-size:24px}p{margin:0;text-wrap:pretty}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:3px}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+html[lang=en] [lang=pt],html[lang=pt] [lang=en]{display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:9;background:var(--ink);color:var(--bg);padding:10px 14px}
+@view-transition{navigation:auto}::view-transition-group(root){animation-duration:.22s}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects"><span lang="en">Skip to projects</span><span lang="pt">Saltar para os projetos</span></a>
+
+<style>
+.hero{background:var(--hero);padding:10px max(5vw,16px) 40px}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;background:var(--hero);padding:8px max(5vw,16px,(100vw - 1160px)/2)}
+.links{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none}.links a{flex:none;border-block:3px solid transparent}.home{gap:7px}.links a[aria-current]{border-bottom-color:var(--hot)}
+@supports (animation-timeline:scroll()){nav::after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--hot);transform-origin:0 0;animation:read linear both;animation-timeline:scroll(root)}@keyframes read{from{transform:scaleX(0)}}}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+#lang{flex:none;margin-left:auto;font:600 16px Geist,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:22px;cursor:pointer}
+#lang:hover{background:var(--ink);color:var(--hero)}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 48px;align-items:end;margin:30px 0 26px}
+h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em}
+.top p{font-size:19px;max-width:46ch;padding-bottom:6px}
+#path{scroll-margin-top:24px;position:relative;height:clamp(380px,40vw,470px)}
+#path svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.go1{stroke-dasharray:1;animation:run 1.8s ease-out}@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.lane{position:absolute;left:0;transform:translateY(-50%);font-weight:600;font-size:16px}
+.n{position:absolute;transform:translate(-50%,-14px);display:grid;justify-items:center;gap:6px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;line-height:1.2;text-align:center;width:var(--nw,112px)}
+.n i{width:28px;height:28px;border-radius:50%;background:var(--hero);border:6px solid var(--ink)}
+.n:hover i{border-color:var(--hot)}.n:hover{text-decoration:underline}
+.n.g{font-weight:600}.n.g i{background:var(--hot);border-color:var(--hot);box-shadow:0 0 0 7px var(--hero),0 0 0 10px var(--hot)}.n.g{gap:15px}
+.n.w{width:clamp(100px,calc(var(--nw,112px)*1.27),142px)}.n.up{transform:translate(-50%,calc(-100% + 14px))}.n.up i{order:2}
+.v .n{width:auto;display:block;transform:none;left:0!important;right:0;height:28px;margin-top:-14px}
+.v .n i{position:absolute;left:calc(var(--x) - 14px)}.v .n>span{position:absolute;left:47%;top:50%;transform:translateY(-50%);text-align:left;font-size:16px;width:53%}
+.cap{font-size:15px;margin-top:44px;color:var(--mut);max-width:80ch}
+@media(max-width:955px){#path{height:600px}.cap{margin-top:20px}}
+@media(max-width:640px){.top{grid-template-columns:1fr}.links{gap:16px}nav a{font-size:16px}#lang{padding:0 11px}}
+</style>
+<nav aria-label="Main"><div class="links">
+<a href="#path" class="home"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M2 15h13M4 15c5 0 3-10 8-10h2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="15" r="2.6" fill="var(--hot)"/></svg><span lang="en">Roadmap</span><span lang="pt">Roadmap</span></a>
+<a href="#projects"><span lang="en">Projects</span><span lang="pt">Projetos</span></a>
+<a href="#experience"><span lang="en">Experience</span><span lang="pt">Experiência</span></a>
+<a href="#certificates"><span lang="en">Certificates</span><span lang="pt">Certificados</span></a>
+<a href="#tools"><span lang="en">Tools</span><span lang="pt">Ferramentas</span></a>
+<a href="#contact"><span lang="en">Contact</span><span lang="pt">Contacto</span></a>
+</div><button id="lang" type="button" aria-label="Mudar para português">PT</button>
+</nav>
+<header class="hero"><div class="in">
+<div class="top"><h1>Pedro Oliveira</h1>
+<p><span lang="en">I've worked in sports data at Stats Perform since 2016, now in quality control. Next is AgentOps: running cloud operations on Azure with AI agents that work within clear rules, ask for approval and record what they do.</span><span lang="pt">Trabalho em dados desportivos na Stats Perform desde 2016, hoje em controlo de qualidade. A seguir, AgentOps: operações cloud em Azure com agentes de IA que cumprem regras claras, pedem aprovação e registam o que fazem.</span></p></div>
+<div id="path"></div>
+<p class="cap"><span lang="en">My path as a branch graph: work is the main line, and each branch is something I learned alongside it. Select a point to read more.</span><span lang="pt">O meu percurso como um grafo de branches: o trabalho é a linha principal e cada ramo é algo que aprendi em paralelo. Escolhe um ponto para saberes mais.</span></p>
+</div></header>
+
+<style>
+.p{display:grid;grid-template-columns:150px minmax(0,1fr) 250px;gap:10px 36px;padding:30px 0;border-top:1px solid var(--line)}
+.p:target h3{background:var(--hot);color:#141517;box-shadow:0 0 0 6px var(--hot);width:fit-content}
+#list{margin-top:32px}.p time{font-weight:600;color:var(--mut)}
+.p p{margin-top:10px;max-width:62ch}.p .t{color:var(--mut);font-size:16px;margin:0}.p .t b{display:block;color:var(--ink);font-weight:600}
+.p .go{display:inline-flex;min-height:44px;align-items:center;font-weight:600}
+.p.big h3{font-size:36px}.p.big p{font-size:19px}
+.lab{margin:18px 0 6px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;max-width:560px;font-size:15px}
+.lab figcaption,.lab label{font-weight:600;display:flex;justify-content:space-between;gap:12px;margin-bottom:10px}
+.lab p{font-size:15px!important;margin-top:10px}.lab p b{font-size:26px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.play button{font:600 17px Geist,system-ui,sans-serif;min-height:48px;padding:0 24px;border:0;border-radius:24px;background:var(--hot);color:#141517;cursor:pointer}.play button:hover{background:var(--ink);color:var(--bg)}
+#task{margin-top:16px;padding-top:4px;border-top:1px solid var(--line)}.lab #task p b{font-size:17px;letter-spacing:0}.row{display:flex;align-items:center;gap:14px;margin-top:12px}.row .ui-button{border-radius:8px;background:var(--ink);color:var(--bg);min-height:44px}
+.bar{display:grid;grid-template-columns:76px minmax(0,1fr) 38px;gap:10px;align-items:center;margin-top:5px}.bar i{height:12px;background:linear-gradient(var(--hot) 0 0) 0/var(--w) 100% no-repeat,var(--line);border-radius:3px}.bar b{font-weight:500;font-variant-numeric:tabular-nums;text-align:right}
+@media(max-width:860px){.p{grid-template-columns:1fr;gap:6px}.p .t{margin-top:8px}}
+</style>
+<main>
+<section class="band" id="projects"><div class="in">
+<h2><span lang="en">Projects, newest first</span><span lang="pt">Projetos, do mais recente ao mais antigo</span></h2>
+<div id="list">
+<article class="p big" id="quest"><time><span lang="en">Dec 2026</span><span lang="pt">Dez 2026</span></time><div><h3><span lang="en">Create Quest</span><span lang="pt">Create Quest</span></h3><p><span lang="en">A fantasy RPG that lives in the corner of a web page. Real-time fights, raids, talents and gear across 60 levels, in a single JavaScript file with no dependencies. It runs isolated from the page it sits on, and a seeded combat simulator gives the same result every time, so balance changes can be compared fairly. It was a fun side project with one goal: the gamification of monotonous processes.</span><span lang="pt">Um RPG de fantasia que vive no canto de uma página web. Combates em tempo real, raids, talentos e equipamento ao longo de 60 níveis, num único ficheiro JavaScript sem dependências. Corre isolado da página onde está, e um simulador de combate com seed dá sempre o mesmo resultado, para comparar mudanças de equilíbrio de forma justa. Foi um side project feito por diversão, com um objetivo: a gamification de processos monótonos.</span></p><div class="lab play" id="play"><button id="launch" type="button"><span lang="en">Launch game</span><span lang="pt">Jogar agora</span></button><p id="pnote" aria-live="polite"><span lang="en">Opens in the corner of this page, about 0.4 MB. Your progress stays in this browser.</span><span lang="pt">Abre no canto desta página, cerca de 0,4 MB. O teu progresso fica neste browser.</span></p><div id="task" hidden><p><b><span lang="en">A monotonous task</span><span lang="pt">Uma tarefa monótona</span></b></p><p><span lang="en">Press Create, again and again. Each one gives your hero 5 energy to fight with.</span><span lang="pt">Carrega em Create, uma e outra vez. Cada um dá ao teu herói 5 de energia para combater.</span></p><div class="row"><button id="create" class="ui-button" type="button"><span class="ui-button-text ui-c">Create</span></button><span id="msgs" class="ui-messages"></span></div></div></div></div><p class="t"><b>JavaScript, Shadow DOM, IndexedDB</b><span lang="en">Fun side project, built with Claude</span><span lang="pt">Side project por diversão, feito com o Claude</span></p></article>
+<article class="p" id="llm"><time><span lang="en">Up to Jul 2026</span><span lang="pt">Até jul 2026</span></time><div><h3><span lang="en">AI agents and LLM fine-tuning</span><span lang="pt">Agentes de IA e fine-tuning de LLMs</span></h3><p><span lang="en">Hands-on notebooks on what sits underneath an agent: tool use, memory, routing between several agents and retrieval over private documents. Also fine-tuning with LoRA, QLoRA and DPO.</span><span lang="pt">Notebooks práticos sobre o que está por baixo de um agente: uso de ferramentas, memória, encaminhamento entre vários agentes e pesquisa em documentos privados. Também fine-tuning com LoRA, QLoRA e DPO.</span></p></div><p class="t"><b>Python</b><span lang="en">Course labs, private repository</span><span lang="pt">Laboratórios de curso, repositório privado</span></p></article>
+<article class="p" id="emotion"><time><span lang="en">Jun 2025</span><span lang="pt">Jun 2025</span></time><div><h3><span lang="en">Emotion detector</span><span lang="pt">Detetor de emoções</span></h3><p><span lang="en">A web app that scores a sentence for anger, disgust, fear, joy and sadness and names the dominant one. Includes error handling and unit tests.</span><span lang="pt">App web que avalia numa frase a raiva, repulsa, medo, alegria e tristeza e indica a dominante. Com tratamento de erros e testes unitários.</span></p><a class="go" href="https://github.com/EncryptedPedro/oaqjp-final-project-emb-ai"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a><figure class="lab"><figcaption><span lang="en">Real output for “I think I am having fun”</span><span lang="pt">Resultado real para “I think I am having fun”</span></figcaption><div class="bar"><span><span lang="en">joy</span><span lang="pt">alegria</span></span><i style="--w:87.7%"></i><b>0.88</b></div><div class="bar"><span><span lang="en">sadness</span><span lang="pt">tristeza</span></span><i style="--w:6.2%"></i><b>0.06</b></div><div class="bar"><span><span lang="en">anger</span><span lang="pt">raiva</span></span><i style="--w:2.9%"></i><b>0.03</b></div><div class="bar"><span><span lang="en">fear</span><span lang="pt">medo</span></span><i style="--w:2.8%"></i><b>0.03</b></div><div class="bar"><span><span lang="en">disgust</span><span lang="pt">repulsa</span></span><i style="--w:0.7%"></i><b>0.01</b></div><p><span lang="en">5 of 5 unit tests passing. Pylint score raised from 7.73 to 10.</span><span lang="pt">5 de 5 testes unitários a passar. Nota do Pylint subiu de 7,73 para 10.</span></p></figure></div><p class="t"><b>Python, Flask, Watson NLP</b><span lang="en">Course final project</span><span lang="pt">Projeto final de curso</span></p></article>
+<article class="p" id="bots"><time><span lang="en">Mar 2025</span><span lang="pt">Mar 2025</span></time><div><h3><span lang="en">Human Benchmark bots</span><span lang="pt">Bots para o Human Benchmark</span></h3><p><span lang="en">Two scripts that play the reaction and sequence memory tests on humanbenchmark.com by reading pixels on the screen and clicking.</span><span lang="pt">Dois scripts que jogam os testes de reação e de memória do humanbenchmark.com, a ler píxeis do ecrã e a clicar.</span></p><a class="go" href="https://github.com/EncryptedPedro/little-python"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a></div><p class="t"><b>Python, PyAutoGUI</b><span lang="en">Own project</span><span lang="pt">Projeto próprio</span></p></article>
+<article class="p" id="booking"><time><span lang="en">Feb 2025</span><span lang="pt">Fev 2025</span></time><div><h3><span lang="en">Restaurant table booking</span><span lang="pt">Reserva de mesas de restaurante</span></h3><p><span lang="en">A restaurant site with a booking form. Available times update with the chosen date, the form stays locked until it is complete, and entries persist as you move around the site.</span><span lang="pt">Site de restaurante com formulário de reservas. Os horários mudam com a data escolhida, o envio só abre com tudo preenchido e os dados mantêm-se ao navegar.</span></p><a class="go" href="https://github.com/EncryptedPedro/capstone"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a></div><p class="t"><b>React, React Router</b><span lang="en">Course capstone</span><span lang="pt">Projeto final de curso</span></p></article>
+<article class="p" id="react"><time><span lang="en">Sep to Nov 2024</span><span lang="pt">Set a nov 2024</span></time><div><h3><span lang="en">React exercises</span><span lang="pt">Exercícios de React</span></h3><p><span lang="en">Where I started: a calculator, hooks, context, forms, fetching data and tests, then a small portfolio page.</span><span lang="pt">Onde comecei: uma calculadora, hooks, context, formulários, pedidos de dados e testes, e depois uma pequena página de portfólio.</span></p><a class="go" href="https://github.com/EncryptedPedro/React-Adv"><span lang="en">Code on GitHub</span><span lang="pt">Código no GitHub</span></a></div><p class="t"><b>React, CSS</b><span lang="en">Course exercises</span><span lang="pt">Exercícios de curso</span></p></article>
+</div>
+</div></section>
+
+<style>
+#experience{background:var(--hot);color:#141517}
+.role{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 36px;margin-top:30px}.role time{font-weight:600;padding-top:3px}.role p{margin-top:4px}
+.role ul{margin:14px 0 0;padding-left:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 44px}
+.next{margin-top:44px;padding:32px 0 56px;border-top:2px solid #141517}.next>h3{font-size:30px}.next>p{margin-top:10px;max-width:72ch}
+.ph{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.85fr) minmax(0,1.05fr);gap:28px 36px;margin:28px 0 0;padding:0;list-style:none}
+.ph h4{margin:0;font-size:20px;font-weight:600;letter-spacing:-.015em}.ph p{margin-top:4px}
+.ph ul{display:flex;flex-wrap:wrap;gap:24px 34px;list-style:none;margin:14px 0 0;padding:0}
+.ph ul{position:relative}
+.ph{position:relative}.ph>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ph button{font:600 15px Geist,system-ui,sans-serif;background:#141517;color:#fff;border:2px solid #141517;padding:5px 11px;min-height:36px;border-radius:18px;cursor:help}
+.ph button:hover,.ph button:focus{background:#fff;color:#141517}.ph button:focus-visible{outline-color:#141517}
+.tip{position:absolute;z-index:2;left:0;right:0;top:calc(100% + 8px);background:#141517;color:#fff;font-size:15px;line-height:1.4;padding:12px 14px;border-radius:8px;visibility:hidden;opacity:0;transition:opacity .12s}
+.ph .maybe{gap:12px}.ph .maybe button{background:transparent;color:#141517;border-style:dashed}.ph .maybe button:hover,.ph .maybe button:focus{background:#fff}
+.ph .maybe .likely{background:#fff;border-style:solid;font-size:17px;padding:7px 15px;border-radius:22px}.ph .maybe .likely:hover,.ph .maybe .likely:focus{background:#141517;color:#fff}.ph .maybe{align-items:center}
+@media(min-width:1061px){.ph .maybe{flex-direction:column;align-items:flex-start}}
+.tip b{display:block;margin-bottom:3px}
+.ph button:hover+.tip,.ph button:focus+.tip{visibility:visible;opacity:1}
+.ph ul:has(button:hover) button:focus:not(:hover)+.tip{visibility:hidden}
+@media(pointer:coarse){.ph button{min-height:44px;border-radius:22px}}
+@media(max-width:1060px){.ph{grid-template-columns:1fr}}
+@media(max-width:760px){.role,.role ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience"><div class="in">
+<h2><span lang="en">Experience and direction</span><span lang="pt">Experiência e rumo</span></h2>
+<div class="role"><time><span lang="en">Nov 2020 to present</span><span lang="pt">Nov 2020 até hoje</span></time><div><h3>Quality Control Administrator</h3><p>Stats Perform (Runningball), Aveiro</p><ul>
+<li><span lang="en">Watch live data on several platforms at once and judge its quality against set metrics.</span><span lang="pt">Acompanhar dados em direto em várias plataformas e avaliar a qualidade com métricas definidas.</span></li>
+<li><span lang="en">Open investigations when something looks wrong, and communicate with clients in English.</span><span lang="pt">Abrir investigações quando algo parece errado e comunicar com clientes em inglês.</span></li>
+<li><span lang="en">Follow standard procedures in an ISO 9001:2015 certified company.</span><span lang="pt">Seguir procedimentos normalizados numa empresa com certificação ISO 9001:2015.</span></li>
+<li><span lang="en">Prioritise under pressure in a 24/7 operation, nights and weekends included.</span><span lang="pt">Definir prioridades sob pressão numa operação 24/7, com noites e fins de semana.</span></li>
+</ul></div></div>
+<div class="role"><time><span lang="en">Mar 2016 to Nov 2020</span><span lang="pt">Mar 2016 a nov 2020</span></time><div><h3>Supporter Multi-sports</h3><p>Stats Perform</p></div></div>
+<div class="next"><h3><span lang="en">Next: AgentOps on Azure</span><span lang="pt">A seguir: AgentOps em Azure</span></h3>
+<p><span lang="en">Procedures, escalation and clear records are already my daily work. This is my certification plan for the technical side.</span><span lang="pt">Procedimentos, escalonamento e registo já são o meu dia a dia. Este é o meu plano de certificações para a parte técnica.</span></p>
+<ol class="ph">
+<li><h4><span lang="en">DevOps foundation</span><span lang="pt">Base de DevOps</span></h4><p><span lang="en">Know the infrastructure agents run on.</span><span lang="pt">Dominar a infraestrutura onde os agentes correm.</span></p><ul><li><button type="button" aria-describedby="tip0">AZ-900</button><span class="tip" role="tooltip" id="tip0"><b>Azure Fundamentals</b><span lang="en">Core cloud concepts, Azure services, costs and governance.</span><span lang="pt">Conceitos base de cloud, serviços Azure, custos e governance.</span></span></li><li><button type="button" aria-describedby="tip1">AZ-104</button><span class="tip" role="tooltip" id="tip1"><b>Azure Administrator Associate</b><span lang="en">Managing identities, networks, storage and virtual machines in Azure.</span><span lang="pt">Gerir identidades, redes, armazenamento e máquinas virtuais em Azure.</span></span></li><li><button type="button" aria-describedby="tip2">Terraform Associate (IaC)</button><span class="tip" role="tooltip" id="tip2"><b>HashiCorp Terraform Associate</b><span lang="en">Infrastructure as Code: describing infrastructure in files, so it can be versioned and repeated.</span><span lang="pt">Infrastructure as Code: descrever a infraestrutura em ficheiros, para a versionar e repetir.</span></span></li><li><button type="button" aria-describedby="tip3">AZ-401</button><span class="tip" role="tooltip" id="tip3"><b>Agentic DevOps Engineer Expert</b><span lang="en">DevOps on Microsoft tools, with AI agents as part of the delivery process.</span><span lang="pt">DevOps com ferramentas Microsoft, com agentes de IA no processo de entrega.</span></span></li></ul></li>
+<li><h4><span lang="en">Agents</span><span lang="pt">Agentes</span></h4><p><span lang="en">Build them and keep them reliable.</span><span lang="pt">Criá-los e mantê-los fiáveis.</span></p><ul><li><button type="button" aria-describedby="tip4">AI-103</button><span class="tip" role="tooltip" id="tip4"><b>Azure AI Apps and Agents Developer Associate</b><span lang="en">Building generative AI apps and agents with Microsoft Foundry.</span><span lang="pt">Criar aplicações de IA generativa e agentes com o Microsoft Foundry.</span></span></li><li><button type="button" aria-describedby="tip5">AI-300</button><span class="tip" role="tooltip" id="tip5"><b>Machine Learning Operations Engineer Associate</b><span lang="en">Deploying, monitoring and improving AI models and generative AI in production.</span><span lang="pt">Pôr em produção, monitorizar e melhorar modelos e IA generativa.</span></span></li></ul></li>
+<li><h4><span lang="en">Specialisation, later</span><span lang="pt">Especialização, mais tarde</span></h4><p><span lang="en">Three options, with AI-500 the most likely.</span><span lang="pt">Três opções. O AI-500 é a mais provável.</span></p><ul class="maybe"><li><button type="button" aria-describedby="tip6">AZ-305</button><span class="tip" role="tooltip" id="tip6"><b>Azure Solutions Architect Expert</b><span lang="en">Designing complete Azure solutions: security, data, continuity and infrastructure.</span><span lang="pt">Desenhar soluções completas em Azure: segurança, dados, continuidade e infraestrutura.</span></span></li><li><button type="button" class="likely" aria-describedby="tip7">AI-500</button><span class="tip" role="tooltip" id="tip7"><b>Multi-Agent AI Solutions Expert</b><span lang="en">Designing systems where several agents work together.</span><span lang="pt">Desenhar sistemas em que vários agentes trabalham em conjunto.</span></span></li><li><button type="button" aria-describedby="tip8">SC-500</button><span class="tip" role="tooltip" id="tip8"><b>Cloud and AI Security Engineer Associate</b><span lang="en">Protecting identities, data and compute in cloud and AI workloads.</span><span lang="pt">Proteger identidades, dados e computação em cargas de cloud e IA.</span></span></li></ul></li>
+</ol></div>
+</div></section>
+
+<style>
+.c{display:grid;gap:22px;margin-top:24px}
+.g1{border:2px solid var(--deep);border-radius:8px;overflow:hidden}
+.c a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;color:var(--ink);text-decoration:none}
+.c a:focus-visible{outline-offset:-4px}
+.c a:hover b{text-decoration:underline}.c b{font-weight:500}.c i{font-style:normal;color:var(--mut);font-size:16px}
+.c .pro{background:var(--deep);color:#fff;padding:22px 24px}
+.c .pro b{font-size:24px;font-weight:600;letter-spacing:-.025em;line-height:1.15}.c .pro i{color:#fff}
+.g1 p{padding:18px 24px 8px;font-weight:600}
+.g1 div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;padding:0 24px 10px}
+.g1 div a{min-height:56px;padding:10px 0;border-top:1px solid var(--line)}
+@media(max-width:760px){.g1 div{grid-template-columns:1fr;padding-inline:16px}.g1 p{padding-inline:16px}.c .pro{grid-template-columns:1fr;gap:8px;padding:20px 16px}}
+</style>
+<section class="band" id="certificates"><div class="in">
+<h2><span lang="en">Certificates</span><span lang="pt">Certificados</span></h2>
+<p style="margin-top:10px"><span lang="en">Each one opens its verification page on Coursera.</span><span lang="pt">Cada um abre a página de verificação no Coursera.</span></p>
+<div class="c" id="certs">
+<div class="g1"><a class="pro" href="https://www.coursera.org/account/accomplishments/specialization/JHXTZ08NWKLL"><b>IBM Generative AI Engineering</b><i><span lang="en">Professional certificate</span><span lang="pt">Certificado profissional</span>, <span lang="en">Aug 2026</span><span lang="pt">Ago 2026</span></i></a>
+<p><span lang="en">Courses in this certificate</span><span lang="pt">Cursos deste certificado</span></p><div><a href="https://www.coursera.org/account/accomplishments/records/0WNCLKDGU9UU"><b>Project: Generative AI Applications with RAG and LangChain</b><i><span lang="en">Aug 2026</span><span lang="pt">Ago 2026</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/WM6ACJAJQTS5"><b>Fundamentals of AI Agents Using RAG and LangChain</b><i><span lang="en">Jul 2026</span><span lang="pt">Jul 2026</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/9W22WCLERMMT"><b>Generative AI Advanced Fine-Tuning for LLMs</b><i><span lang="en">Jun 2026</span><span lang="pt">Jun 2026</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/PW5FYENVRHYD"><b>Generative AI Engineering and Fine-Tuning Transformers</b><i><span lang="en">May 2026</span><span lang="pt">Mai 2026</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/GPF8R7HPZZRP"><b>Generative AI Language Modeling with Transformers</b><i><span lang="en">Apr 2026</span><span lang="pt">Abr 2026</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/0TB3GGGJFPD1"><b>Gen AI Foundational Models for NLP &amp; Language Understanding</b><i><span lang="en">Mar 2026</span><span lang="pt">Mar 2026</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/X9QPRGPD24UB"><b>Generative AI and LLMs: Architecture and Data Preparation</b><i><span lang="en">Dec 2025</span><span lang="pt">Dez 2025</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/D2A957IN41WJ"><b>Introduction to Deep Learning &amp; Neural Networks with Keras</b><i><span lang="en">Dec 2025</span><span lang="pt">Dez 2025</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/LUV56J0R3A7E"><b>Machine Learning with Python</b><i><span lang="en">Oct 2025</span><span lang="pt">Out 2025</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/BOGVAJHTRU1I"><b>Data Analysis with Python</b><i><span lang="en">Sep 2025</span><span lang="pt">Set 2025</span></i></a>
+</div></div><div class="g1"><a class="pro" href="https://coursera.org/verify/professional-cert/ATQJ0UL8ND5W"><b>Meta Front-End Developer</b><i><span lang="en">Professional certificate</span><span lang="pt">Certificado profissional</span>, <span lang="en">Feb 2025</span><span lang="pt">Fev 2025</span></i></a>
+<p><span lang="en">Courses in this certificate</span><span lang="pt">Cursos deste certificado</span></p><div><a href="https://www.coursera.org/account/accomplishments/records/WNWN9EIGDT10"><b>Front-End Developer Capstone</b><i><span lang="en">Feb 2025</span><span lang="pt">Fev 2025</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/KMR24CIS09DC"><b>Principles of UX/UI Design</b><i><span lang="en">Dec 2024</span><span lang="pt">Dez 2024</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/JQR4A7EP9F7W"><b>Advanced React</b><i><span lang="en">Nov 2024</span><span lang="pt">Nov 2024</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/HP2WIMV58P0O"><b>React Basics</b><i><span lang="en">Sep 2024</span><span lang="pt">Set 2024</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/6JXZJ99IP5EF"><b>HTML and CSS in depth</b><i><span lang="en">Sep 2024</span><span lang="pt">Set 2024</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/2C44NQ8ALRTC"><b>Programming with JavaScript</b><i><span lang="en">Aug 2024</span><span lang="pt">Ago 2024</span></i></a>
+<a href="https://www.coursera.org/account/accomplishments/records/Y8U6EY33FL4U"><b>Introduction to Front-End Development</b><i><span lang="en">Jul 2024</span><span lang="pt">Jul 2024</span></i></a>
+</div></div></div>
+</div></section>
+
+<style>
+.s{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:28px}
+.s ul{list-style:none;margin:12px 0 0;padding:0}.s li{padding:9px 0;border-top:1px solid var(--line)}
+@media(max-width:760px){.s{grid-template-columns:1fr}}
+</style>
+<section class="band" id="tools" style="padding-top:0"><div class="in">
+<h2><span lang="en">Tools</span><span lang="pt">Ferramentas</span></h2>
+<div class="s">
+<div><h3><span lang="en">Web basics</span><span lang="pt">Bases de web</span></h3><ul><li>JavaScript</li><li>React</li><li>HTML, CSS</li><li>Python, Flask</li></ul></div>
+<div><h3><span lang="en">Learning now</span><span lang="pt">A aprender</span></h3><ul><li>Azure</li><li>Terraform</li><li>DevOps, CI/CD</li><li><span lang="en">Agent orchestration</span><span lang="pt">Orquestração de agentes</span></li></ul></div>
+</div></div></section>
+</main>
+
+<style>
+footer{background:var(--deep);color:#fff}footer a{color:#fff;font-size:clamp(16px,5.4vw,22px);font-weight:600;display:inline-flex;min-height:44px;align-items:center}
+footer p{margin-top:10px}.made{font-size:15px;opacity:.8}.pdf{font:600 16px Geist,system-ui,sans-serif;min-height:44px;padding:0 18px;border:2px solid #fff;border-radius:22px;background:none;color:#fff;cursor:pointer}.pdf:hover{background:#fff;color:#141517}
+</style>
+<footer class="band" id="contact"><div class="in">
+<h2><span lang="en">Get in touch</span><span lang="pt">Fala comigo</span></h2>
+<p>Aveiro, Portugal</p>
+<p><a href="https://www.linkedin.com/in/encryptedpedro/">linkedin.com/in/encryptedpedro</a><br><a href="https://github.com/EncryptedPedro">github.com/EncryptedPedro</a></p>
+<p><button class="pdf" type="button" hidden><span lang="en">Save as PDF</span><span lang="pt">Guardar em PDF</span></button></p>
+<p class="made"><span lang="en">Updated December 2026. Hosted on Cloudflare Pages.</span><span lang="pt">Atualizado em dezembro de 2026. Alojado no Cloudflare Pages.</span></p>
+</div></footer>
+
+<style>
+@media print{:root{color-scheme:light!important}*{color:#000!important;background:none!important;box-shadow:none!important}
+body{font-size:9pt;line-height:1.35}nav,#path,.cap,.lab,.tip,.pdf,.made,.skip,.ph>svg,.go,#tools,#certificates .in>p{display:none!important}
+.band,.hero{padding:0!important}.in{max-width:none}h1{font-size:24pt}h2{font-size:14pt;margin-top:12pt}h3,.p.big h3,.next>h3{font-size:10.5pt}.top{margin:0;grid-template-columns:1fr;gap:4pt}.top p,.p p,.p.big p,.p .t{font-size:9pt;max-width:none;margin-top:2pt;padding:0}
+#list{margin-top:4pt}.p{grid-template-columns:28mm 1fr 40mm;gap:0 5mm;padding:5pt 0;break-inside:avoid}.role{grid-template-columns:28mm 1fr;gap:0 5mm;margin-top:6pt;break-inside:avoid}.role ul{margin-top:3pt;gap:2pt 6mm;grid-template-columns:1fr 1fr}
+.next{margin-top:8pt;padding:6pt 0 0;border-top-width:1px;break-inside:avoid}.ph{margin-top:5pt;grid-template-columns:1.2fr .8fr 1fr;gap:4mm}.ph h4{font-size:9.5pt}.ph ul,.ph .maybe{margin-top:3pt;gap:2pt 6pt;flex-direction:row}.ph button,.ph .maybe .likely{min-height:0;padding:0 4pt;font-size:8pt;border-width:1px}
+.c{margin-top:5pt;gap:6pt}.g1{border-width:1px;break-inside:avoid}.c .pro{grid-template-columns:1fr auto;padding:4pt 8pt}.c .pro b{font-size:10.5pt}.c i{font-size:8pt}.g1 p{display:none}.g1 div{padding:0 8pt 3pt;gap:0 8mm;grid-template-columns:1fr 1fr}.g1 div a{min-height:0;padding:2pt 0}
+footer a{font-size:10pt;min-height:0}footer h2{margin-top:10pt}footer p{margin-top:2pt}}
+</style>
+<script>
+{
+const P=[{id:'react',x:37,y:14,s:'React'},
+{id:'booking',x:47,y:14,s:['Table booking','Reservas']},
+{id:'bots',x:54,y:38,s:['Test bots','Bots']},
+{id:'emotion',x:64,y:38,s:['Emotion detector','Emoções']},
+{id:'llm',x:77,y:62,s:['Agents and LLMs','Agentes e LLMs']},
+{id:'quest',x:85,y:14,s:'Create Quest'}];
+const root=document.documentElement,path=document.getElementById('path'),btn=document.getElementById('lang');
+const two=a=>Array.isArray(a)?`<span lang="en">${a[0]}</span><span lang="pt">${a[1]}</span>`:a;
+const W=[{id:'experience',x:13,y:86,s:'Supporter / Scout Multi-sports, Stats Perform, 2016'},{id:'experience',x:26.5,y:86,s:'Quality Control, Stats Perform, 2020'}];
+const LANES=[[14,'Web'],[38,'Python'],[62,['AI','IA']],[86,['Work','Trabalho']]];
+// each branch: leaves main at a, joins its lane at b, leaves the lane at c, is back on main at d
+const B=[{y:14,a:28,b:35,c:86,d:91},{y:38,a:45,b:52,c:65,d:70},{y:62,a:69,b:75,c:78,d:83}];
+let first=true;
+function draw(){
+  const w=path.clientWidth,h=path.clientHeight,v=w<860,M=86;
+  const lane=y=>v?6+(M-y)/72*30:y;
+  const at=(x,y)=>v?[lane(y)/100*w,(x-12)/85*h]:[x/100*w,y/100*h];
+  const q=(x,y)=>at(x,y).join(' ');
+  const bend=(x1,y1,x2,y2)=>`C${q((x1+x2)/2,y1)} ${q((x1+x2)/2,y2)} ${q(x2,y2)}`;
+  const c=first?'class="go1"':'';first=false;
+  const g=at(95,M),dot=(p,cl)=>{const a=at(p.x,p.y);return`<a class="n${cl}" href="#${p.id}" style="left:${a[0]}px;top:${a[1]}px;--x:${a[0]}px"><i></i><span>${two(p.s)}</span></a>`};
+  path.classList.toggle('v',v);path.style.setProperty('--nw',Math.min(112,w*.11-6)+'px');
+  path.innerHTML=`<svg aria-hidden="true"><g fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round">`+
+  B.map(b=>`<path ${c} pathLength="1" d="M${q(b.a,M)}${bend(b.a,M,b.b,b.y)}L${q(b.c,b.y)}${bend(b.c,b.y,b.d,M)}"/>`).join('')+
+  `<path ${c} pathLength="1" d="M${q(13,M)}L${q(91,M)}"/></g><path d="M${q(91,M)}L${g[0]} ${g[1]}" stroke="var(--hot)" stroke-width="5"/></svg>`+
+  (v?'':LANES.map(l=>`<span class="lane" style="top:${l[0]}%">${two(l[1])}</span>`).join(''))+
+  [...W,...P].map(p=>dot(p,p.y<80?' up':' w')).join('')+dot({id:'experience',x:95,y:M,s:'AgentOps'},' g');
+}
+const ro=new ResizeObserver(draw);ro.observe(path);
+addEventListener('keydown',e=>{if(e.key==='Escape')document.activeElement.blur()});
+// arrows between certifications: straight on one row, curved when the next one is elsewhere
+const plan=document.querySelector('.ph'),wires=document.createElementNS('http://www.w3.org/2000/svg','svg');
+wires.setAttribute('aria-hidden','true');
+function wire(){
+  const o=plan.getBoundingClientRect(),bs=[...plan.querySelectorAll('button')];
+  const box=e=>{const r=e.getBoundingClientRect();return{l:r.left-o.left,r:r.right-o.left,t:r.top-o.top,b:r.bottom-o.top,y:(r.top+r.bottom)/2-o.top,ul:e.closest('ul')}};
+  const right=(x,y)=>`M${x-6} ${y-5}L${x} ${y}L${x-6} ${y+5}`,down=(x,y)=>`M${x-5} ${y-6}L${x} ${y}L${x+5} ${y-6}`;
+  const maybe=bs.filter(e=>e.closest('.maybe')),sure=bs.filter(e=>!maybe.includes(e));
+  let d='',f='',tips='';
+  sure.slice(1).forEach((e,i)=>{
+    const a=box(sure[i]),b=box(e),x=a.r+6;
+    if(b.l>a.r){ // next one is to the right
+      const X=b.l-6,m=(x+X)/2;
+      d+=`M${x} ${a.y}C${m} ${a.y} ${m} ${b.y} ${X} ${b.y}`+right(X,b.y);
+    }else if(a.ul===b.ul){ // next row: loop back between the rows
+      const X=Math.min(a.r+20,o.width+10),m=(a.b+b.t)/2-2,q=(m-a.y)/2,z=b.l+24;
+      d+=`M${Math.min(x,X)} ${a.y}C${X+6} ${a.y} ${X+6} ${m} ${X-10} ${m}L${z+10} ${m}Q${z} ${m} ${z} ${b.t-3}`+down(z,b.t-3);
+    }else{ // next stage below
+      const X=a.r+24,Y=a.b+16;
+      d+=`M${x} ${a.y}Q${X} ${a.y} ${X} ${Y}`+down(X,Y);
+    }
+  });
+  // the options: one dashed branch to each, none before another
+  const a=box(sure.at(-1)),x=a.r+6;
+  if(box(maybe[0]).l>a.r)maybe.forEach(e=>{const b=box(e),X=b.l-6,m=(x+X)/2;const c=`M${x} ${a.y}C${m} ${a.y} ${m} ${b.y} ${X} ${b.y}`;if(e.className)d+=c;else f+=c;tips+=right(X,b.y)});
+  else{const X=a.r+24,Y=a.b+16;f=`M${x} ${a.y}Q${X} ${a.y} ${X} ${Y}`;tips=down(X,Y)}
+  wires.innerHTML=`<g fill="none" stroke="#141517" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="${d}${tips}"/><path d="${f}" stroke-dasharray="4 6"/></g>`;
+}
+plan.append(wires);
+const wo=new ResizeObserver(wire);wo.observe(plan);document.fonts?.ready.then(wire);
+function set(l){root.lang=l;btn.textContent=l==='en'?'PT':'EN';btn.setAttribute('aria-label',l==='en'?'Mudar para português':'Switch to English');wire()}
+let saved;try{saved=localStorage.getItem('lang')}catch(e){}
+set(saved||((navigator.language||'').startsWith('pt')?'pt':'en'));
+btn.addEventListener('click',()=>{const l=root.lang==='en'?'pt':'en';document.startViewTransition?document.startViewTransition(()=>set(l)):set(l);try{localStorage.setItem('lang',l)}catch(e){}});
+// Create Quest: loaded only when asked for. The game watches this page for a "Create" press followed by its success message
+const $=i=>document.getElementById(i),launch=$('launch');let game=null,mt;
+const label=(en,pt)=>launch.innerHTML=`<span lang="en">${en}</span><span lang="pt">${pt}</span>`;
+launch.addEventListener('click',()=>{
+  if(game){const off=game.style.display!=='none';game.style.display=off?'none':'';off?label('Show game','Mostrar o jogo'):label('Hide game','Esconder o jogo');return}
+  launch.disabled=true;label('Loading','A carregar');
+  try{localStorage.setItem('_','1');localStorage.removeItem('_')}catch(e){const m={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>k in m?m[k]:null,setItem:(k,v)=>{m[k]=String(v)},removeItem:k=>{delete m[k]}}})}
+  const js=document.createElement('script');js.src='create-quest.js';
+  js.onload=()=>{launch.disabled=false;game=$('create-quest-host');label('Hide game','Esconder o jogo');$('pnote').hidden=true;$('task').hidden=false;if(innerWidth<760)$('play').scrollIntoView({block:'start'})};
+  js.onerror=()=>{launch.disabled=false;js.remove();label('Try again','Tentar de novo');$('pnote').innerHTML='<span lang="en">The game did not load. Check your connection.</span><span lang="pt">O jogo não carregou. Verifica a ligação.</span>'};
+  document.body.append(js);
+});
+$('create').addEventListener('click',()=>{clearTimeout(mt);$('msgs').innerHTML='';setTimeout(()=>{$('msgs').innerHTML='<span class="ui-messages-info-summary" lang="">Process was successful!</span>';mt=setTimeout(()=>$('msgs').innerHTML='',4000)},350)});
+// mark the section being read
+const links=[...document.querySelectorAll('.links a')];
+const seen=new IntersectionObserver(es=>es.forEach(e=>{const l=links.find(l=>l.hash==='#'+e.target.id);if(e.isIntersecting)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')}),{rootMargin:'-45% 0px -54%'});
+links.forEach(l=>seen.observe(document.querySelector(l.hash)));
+// printing is blocked inside previews, so the button shows only on the real site
+const pdf=document.querySelector('.pdf');if(self===top){pdf.hidden=false;pdf.addEventListener('click',()=>print())}
+}
+</script>
+</body>
+</html>
