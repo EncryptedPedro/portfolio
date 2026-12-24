@@ -41,12 +41,15 @@ nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;bac
 nav a{color:var(--ink);text-decoration:none;font-weight:500;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
 #lang{flex:none;margin-left:auto;font:600 15px Geist,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:22px;cursor:pointer}
 #lang:hover{background:var(--ink);color:var(--hero)}
-.top{display:grid;grid-template:"name go" auto "now now" auto "about about" auto "me me" auto/minmax(0,1fr) auto;gap:0 36px;align-items:last baseline;margin:36px 0 44px}
+.act{flex:none;display:flex;align-items:center;gap:24px;margin-left:auto}.act+#lang{margin-left:8px}.act .pdf{font:500 17px Geist,system-ui,sans-serif;min-height:44px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer}.act .pdf:hover{text-decoration:underline}
+@media(max-width:1150px){.links,.act{gap:17px}.act+#lang{margin-left:0}}@media(max-width:1020px){.links{gap:24px}.act{display:none}.act+#lang{margin-left:auto}}
+.top{display:grid;grid-template:"name" auto "now" auto "about" auto "me" auto/minmax(0,1fr);margin:36px 0 44px}
 h1{grid-area:name;white-space:nowrap;font-size:clamp(44px,calc(13.5vw - 40px),128px);letter-spacing:-.05em;line-height:.95;margin-left:-.035em}
 .now-l{grid-area:now;font-size:24px;line-height:1.35;text-wrap:balance;margin-top:28px}
-.hi{grid-area:go;display:flex;flex-wrap:wrap;gap:12px}.hi a,.hi .pdf{font:600 15px Geist,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:22px;color:var(--ink);text-decoration:none}.hi [hidden]{display:none}.hi a{background:var(--ink);color:var(--hero)}.hi a:hover{background:none;color:var(--ink)}.hi .pdf:hover{background:var(--ink);color:var(--hero)}
+.hi{grid-area:go;display:none;flex-wrap:wrap;gap:12px}.hi a,.hi .pdf{font:600 15px Geist,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:22px;color:var(--ink);text-decoration:none}.hi [hidden]{display:none}.hi a{background:var(--ink);color:var(--hero)}.hi a:hover{background:none;color:var(--ink)}.hi .pdf:hover{background:var(--ink);color:var(--hero)}
 #about{grid-area:about;font-size:24px;margin-top:36px;padding-top:28px;border-top:2px solid var(--ink)}
 .me{grid-area:me;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 48px;align-items:start;margin-top:12px}.me div p+p{margin-top:12px}
+@media(max-width:1020px){.top{grid-template:"name" auto "now" auto "go" auto "about" auto "me" auto/minmax(0,1fr)}.hi{display:flex;margin-top:24px}}
 @media(max-width:860px){.top{grid-template:"name" auto "now" auto "go" auto "about" auto "me" auto/minmax(0,1fr);margin-top:24px}h1{font-size:clamp(44px,14vw,120px)}.now-l{font-size:19px;line-height:1.5;text-wrap:pretty;margin-top:16px}.hi{margin-top:20px}.me{grid-template-columns:minmax(0,1fr)}}
 #path{scroll-margin-top:24px;position:relative;display:grid;--bw:clamp(180px,19vw,230px);grid-template-columns:var(--bw) minmax(0,1fr);gap:52px clamp(36px,6vw,80px);align-items:center}
 #path>:not(svg){grid-column:2}#path>a.job{grid-column:1;align-self:start;width:auto}#path>.rw{min-width:0}
@@ -79,7 +82,7 @@ h1{grid-area:name;white-space:nowrap;font-size:clamp(44px,calc(13.5vw - 40px),12
 <a href="#certificates"><span lang="en">Certificates</span><span lang="pt">Certificados</span></a>
 <a href="#tools"><span lang="en">Tools</span><span lang="pt">Ferramentas</span></a>
 <a href="#contact"><span lang="en">Contact</span><span lang="pt">Contacto</span></a>
-</div><button id="lang" type="button" aria-label="Mudar para português">PT</button>
+</div><span class="act"><a href="https://www.linkedin.com/in/encryptedpedro/">LinkedIn</a><button class="pdf" type="button" hidden><span lang="en">CV as PDF</span><span lang="pt">CV em PDF</span></button></span><button id="lang" type="button" aria-label="Mudar para português">PT</button>
 </nav>
 <header class="hero"><div class="in">
 <div class="top"><h1>Pedro Oliveira</h1>
@@ -268,7 +271,7 @@ launch.addEventListener('click',()=>{
 });
 $('create').addEventListener('click',()=>{clearTimeout(mt);$('msgs').innerHTML='';setTimeout(()=>{$('msgs').innerHTML='<span class="ui-messages-info-summary" lang="">Process was successful!</span>';mt=setTimeout(()=>$('msgs').innerHTML='',4000)},350)});
 // mark the section being read
-const links=[...document.querySelectorAll('.links a')];
+const links=[...document.querySelectorAll('.links a[href^="#"]')];
 const seen=new IntersectionObserver(es=>es.forEach(e=>{const l=links.find(l=>l.hash==='#'+e.target.id);if(e.isIntersecting)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')}),{rootMargin:'-45% 0px -54%'});
 links.forEach(l=>seen.observe(document.querySelector(l.hash)));
 // printing is blocked inside previews, so the button shows only on the real site
