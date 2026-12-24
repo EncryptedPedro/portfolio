@@ -44,7 +44,8 @@ nav a{color:var(--ink);text-decoration:none;font-weight:500;min-height:44px;disp
 .top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 48px;align-items:last baseline;margin:30px 0 26px}
 h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em;margin-left:-.03em}
 .top p{font-size:19px;max-width:46ch;padding-bottom:6px}
-.top .me{align-self:first baseline;margin-top:22px}h2.me{font-size:24px}.top .me p{font-size:17px;max-width:62ch}@media(max-width:860px){.top div.me{margin-top:0}}
+.top .hi{grid-column:2;display:flex;flex-wrap:wrap;gap:12px;padding:4px 0 0}.hi a,.hi .pdf{font:600 15px Geist,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:22px;color:var(--ink);text-decoration:none}.hi [hidden]{display:none}.hi a{background:var(--ink);color:var(--hero)}.hi a:hover{background:none;color:var(--ink)}.hi .pdf:hover{background:var(--ink);color:var(--hero)}
+.top .me{align-self:first baseline;margin-top:22px}h2.me{font-size:24px}.top .me p{font-size:17px;max-width:62ch}@media(max-width:860px){.top div.me{margin-top:0}.top .hi{grid-column:auto}}
 #path{scroll-margin-top:24px;position:relative;height:clamp(380px,40vw,470px)}
 #path svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .go1{stroke-dasharray:1;animation:run 1.8s ease-out}@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
@@ -72,6 +73,7 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em;margin-left:-.03em}
 <header class="hero"><div class="in">
 <div class="top"><h1>Pedro Oliveira</h1>
 <p><span lang="en">I've worked in sports data at Stats Perform since 2016, now in quality control. Next is AgentOps: running cloud operations on Azure with AI agents.</span><span lang="pt">Trabalho em dados desportivos na Stats Perform desde 2016, hoje em controlo de qualidade. A seguir, AgentOps: operações cloud em Azure com agentes de IA.</span></p>
+<p class="hi"><a href="https://www.linkedin.com/in/encryptedpedro/">LinkedIn</a><button class="pdf" type="button" hidden><span lang="en">Save as PDF</span><span lang="pt">Guardar em PDF</span></button></p>
 <h2 class="me" id="about"><span lang="en">About me</span><span lang="pt">Sobre mim</span></h2>
 <div class="me"><p><span lang="en">In short, I'd describe myself as curious, open-minded, competitive and introverted.</span><span lang="pt">De forma breve, descrevo-me como: curioso, open-minded, competitivo e introvertido.</span></p><p><span lang="en">I adapt to the circumstances and to the dynamics around me, while keeping to my principles. I rarely turn down a chance to grow.</span><span lang="pt">Adapto-me às circunstâncias e à dinâmica do meu ambiente, mantendo os meus princípios. Raramente nego oportunidades de crescimento.</span></p><p><span lang="en">Off the clock I go for bike rides, play just about anything on PC and, now and then, come up with something absurd with Claude. I'm interested in crypto and anything with revolutionary potential.</span><span lang="pt">Fora de horas dou voltas de bicicleta, jogo seja o que for no PC e, por vezes, invento qualquer coisa descabida com o Claude. Interesso-me por cripto e por tudo o que tenha potencial revolucionário.</span></p><p><span lang="en">I believe the future will lean heavily on AI, especially agents. That's why I want to prepare as fast as I can, to propel myself into that future.</span><span lang="pt">Acredito que o futuro vai ter bastante ênfase na IA, especialmente em agentes. Por isso, quero preparar-me o mais rapidamente possível para me alavancar nesse futuro.</span></p></div></div>
 <div id="path"></div>
@@ -139,7 +141,12 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em;margin-left:-.03em}
 <li><span lang="en">Follow standard procedures in an ISO 9001:2015 certified company.</span><span lang="pt">Seguir procedimentos normalizados numa empresa com certificação ISO 9001:2015.</span></li>
 <li><span lang="en">Prioritise under pressure in a 24/7 operation, nights and weekends included.</span><span lang="pt">Definir prioridades sob pressão numa operação 24/7, com noites e fins de semana.</span></li>
 </ul></div></div>
-<div class="role"><time><span lang="en">Mar 2016 to Nov 2020</span><span lang="pt">Mar 2016 a nov 2020</span></time><div><h3>Supporter / Scout Multi-sports</h3><p>Stats Perform</p></div></div>
+<div class="role"><time><span lang="en">Mar 2016 to Nov 2020</span><span lang="pt">Mar 2016 a nov 2020</span></time><div><h3>Supporter / Scout Multi-sports</h3><p>Stats Perform. <span lang="en">The role is now called Data Collection Analyst.</span><span lang="pt">A função chama-se hoje Data Collection Analyst.</span></p><ul>
+<li><span lang="en">Cover and monitor sports data in real time, across several sports.</span><span lang="pt">Fazer a cobertura e monitorização de dados desportivos em tempo real, em várias modalidades.</span></li>
+<li><span lang="en">Act as the first line of support for the scouts who collect the data.</span><span lang="pt">Ser a primeira linha de apoio aos scouts que recolhem os dados.</span></li>
+<li><span lang="en">Check incoming data against TV pictures and other live sources.</span><span lang="pt">Confirmar os dados recebidos com imagens de TV e outras fontes em direto.</span></li>
+<li><span lang="en">Correct scores and statistics while the game is still running.</span><span lang="pt">Corrigir resultados e estatísticas ainda durante o jogo.</span></li>
+</ul></div></div>
 <div class="next"><h3><span lang="en">Next: AgentOps on Azure</span><span lang="pt">A seguir: AgentOps em Azure</span></h3>
 <p><span lang="en">Certification plan for the technical side, with real projects carried out regularly.</span><span lang="pt">Plano de certificações para a parte técnica, com projetos reais a serem executados periodicamente.</span></p>
 <ol class="ph">
@@ -216,7 +223,7 @@ footer p{margin-top:10px}.made{font-size:15px;opacity:.8}.pdf{font:600 15px Geis
 
 <style>
 @media print{:root{color-scheme:light!important}*{color:#000!important;background:none!important;box-shadow:none!important}
-body{font-size:9pt;line-height:1.35}nav,#path,.cap,.lab,.tip,.pdf,.made,.skip,.ph>svg,.go,#certificates .in>p{display:none!important}
+body{font-size:9pt;line-height:1.35}nav,#path,.cap,.hi,.lab,.tip,.pdf,.made,.skip,.ph>svg,.go,#certificates .in>p{display:none!important}
 .band,.hero{padding:0!important}.in{max-width:none}h1{font-size:24pt}h2{font-size:14pt;margin-top:12pt}h3,.p.big h3,.next>h3{font-size:10.5pt}.top .me{margin-top:4pt}h2.me{font-size:10.5pt}.top{margin:0;grid-template-columns:1fr;gap:4pt}.top p,.top .me p,.p p,.p.big p,.p .t,.p.big .t{font-size:9pt;max-width:none;margin-top:2pt;padding:0}
 #list{margin-top:4pt}.p time,.p.big time,.role time{padding:0}.p{grid-template-columns:34mm 1fr 40mm;gap:0 5mm;padding:5pt 0;break-inside:avoid}.role{grid-template-columns:34mm 1fr;gap:0 5mm;margin-top:6pt;break-inside:avoid}.role ul{margin-top:3pt;gap:2pt 6mm;grid-template-columns:1fr 1fr}
 .next{margin-top:8pt;padding:6pt 0 0;border-top-width:1px;break-inside:avoid}.ph{margin-top:5pt;grid-template-columns:1.2fr .8fr 1fr;gap:4mm}.ph h4{font-size:9.5pt}.ph ul,.ph .maybe{margin-top:3pt;gap:2pt 6pt;flex-direction:row}.ph button,.ph .maybe .likely{min-height:0;padding:0 4pt;font-size:8pt;border-width:1px}
@@ -308,7 +315,7 @@ const links=[...document.querySelectorAll('.links a')];
 const seen=new IntersectionObserver(es=>es.forEach(e=>{const l=links.find(l=>l.hash==='#'+e.target.id);if(e.isIntersecting)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')}),{rootMargin:'-45% 0px -54%'});
 links.forEach(l=>seen.observe(document.querySelector(l.hash)));
 // printing is blocked inside previews, so the button shows only on the real site
-const pdf=document.querySelector('.pdf');if(self===top){pdf.hidden=false;pdf.addEventListener('click',()=>print())}
+if(self===top)document.querySelectorAll('.pdf').forEach(b=>{b.hidden=false;b.addEventListener('click',()=>print())})
 }
 </script>
 </body>
