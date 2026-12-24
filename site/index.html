@@ -53,7 +53,7 @@ h1{font-size:clamp(42px,6.6vw,72px);letter-spacing:-.045em;margin-left:-.03em}
 .n i{width:28px;height:28px;border-radius:50%;background:var(--hero);border:6px solid var(--ink)}
 .n:hover i{border-color:var(--hot)}.n:hover{text-decoration:underline}
 .n.g{font-weight:600}.n.g i{background:var(--hot);border-color:var(--hot);box-shadow:0 0 0 7px var(--hero),0 0 0 10px var(--hot)}.n.g{gap:15px}
-.n.w{width:clamp(100px,calc(var(--nw,112px)*1.27),142px)}.n.up{transform:translate(-50%,calc(-100% + 14px))}.n.up i{order:2}
+.n.w{width:clamp(100px,calc(var(--nw,112px)*1.27),142px)}.n.w>span{white-space:nowrap}.v .n.w>span{white-space:normal}.n.up{transform:translate(-50%,calc(-100% + 14px))}.n.up i{order:2}
 #path.v{margin-top:44px}.v .n{width:auto;display:block;transform:none;left:0!important;right:0;height:28px;margin-top:-14px}
 .v .n i{position:absolute;left:calc(var(--x) - 14px)}.v .n>span{position:absolute;left:47%;top:50%;transform:translateY(-50%);text-align:left;width:53%}
 .cap{font-size:15px;margin-top:44px;color:var(--mut);max-width:80ch}
@@ -216,12 +216,12 @@ footer p{margin-top:10px}.made{font-size:15px;opacity:.8}.pdf{font:600 15px Geis
 
 <style>
 @media print{:root{color-scheme:light!important}*{color:#000!important;background:none!important;box-shadow:none!important}
-body{font-size:9pt;line-height:1.35}nav,#path,.cap,.lab,.tip,.pdf,.made,.skip,.ph>svg,.go,#tools,#certificates .in>p{display:none!important}
+body{font-size:9pt;line-height:1.35}nav,#path,.cap,.lab,.tip,.pdf,.made,.skip,.ph>svg,.go,#certificates .in>p{display:none!important}
 .band,.hero{padding:0!important}.in{max-width:none}h1{font-size:24pt}h2{font-size:14pt;margin-top:12pt}h3,.p.big h3,.next>h3{font-size:10.5pt}.top .me{margin-top:4pt}h2.me{font-size:10.5pt}.top{margin:0;grid-template-columns:1fr;gap:4pt}.top p,.top .me p,.p p,.p.big p,.p .t,.p.big .t{font-size:9pt;max-width:none;margin-top:2pt;padding:0}
 #list{margin-top:4pt}.p time,.p.big time,.role time{padding:0}.p{grid-template-columns:34mm 1fr 40mm;gap:0 5mm;padding:5pt 0;break-inside:avoid}.role{grid-template-columns:34mm 1fr;gap:0 5mm;margin-top:6pt;break-inside:avoid}.role ul{margin-top:3pt;gap:2pt 6mm;grid-template-columns:1fr 1fr}
 .next{margin-top:8pt;padding:6pt 0 0;border-top-width:1px;break-inside:avoid}.ph{margin-top:5pt;grid-template-columns:1.2fr .8fr 1fr;gap:4mm}.ph h4{font-size:9.5pt}.ph ul,.ph .maybe{margin-top:3pt;gap:2pt 6pt;flex-direction:row}.ph button,.ph .maybe .likely{min-height:0;padding:0 4pt;font-size:8pt;border-width:1px}
 .c{margin-top:5pt;gap:6pt}.g1{border-width:1px;break-inside:avoid}.c .pro{grid-template-columns:1fr auto;padding:4pt 8pt}.c .pro b{font-size:10.5pt}.c i{font-size:8pt}.g1 p{display:none}.g1 div{padding:0 8pt 3pt;gap:0 8mm;grid-template-columns:1fr 1fr}.g1 div a{min-height:0;padding:2pt 0}
-footer a{font-size:10pt;min-height:0}footer h2{margin-top:10pt}footer p{margin-top:2pt}}
+.now i{display:none!important}.now small{font-size:8pt}#tools h2{margin-bottom:4pt}.s{display:block;margin:0}.s>div{display:grid;grid-template-columns:34mm 1fr;gap:5mm;align-items:baseline;break-inside:avoid}.s h3{font-size:9pt}.s ul{margin:0}.s li{display:inline;border:0;padding:0}.s li+li::before{content:"·";margin:0 5pt}footer a{font-size:10pt;min-height:0}footer h2{margin-top:10pt}footer p{margin-top:2pt}}
 </style>
 <script>
 {
@@ -234,7 +234,7 @@ const P=[{id:'react',x:35.5,y:14,s:'React'},
 {id:'pipeline',x:87,y:14,s:'CI/CD'}];
 const root=document.documentElement,path=document.getElementById('path'),btn=document.getElementById('lang');
 const two=a=>Array.isArray(a)?`<span lang="en">${a[0]}</span><span lang="pt">${a[1]}</span>`:a;
-const W=[{id:'experience',x:13,y:86,s:'Supporter / Scout Multi-sports, Stats Perform, 2016'},{id:'experience',x:26.5,y:86,s:'Quality Control, Stats Perform, 2020'}];
+const W=[{id:'experience',x:12,y:86,s:'Supporter / Scout|Multi-sports, Stats Perform, 2016'},{id:'experience',x:26.5,y:86,s:'Quality Control, Stats Perform, 2020'}];
 const LANES=[[14,'Web'],[38,'Python'],[62,['AI','IA']],[86,['Work','Trabalho']]];
 // each branch: leaves main at a, joins its lane at b, leaves the lane at c, is back on main at d
 const B=[{y:14,a:28,b:33.5,c:88,d:92},{y:38,a:41,b:48,c:59.5,d:64.5},{y:62,a:64,b:70,c:73,d:78.5}];
@@ -246,11 +246,11 @@ function draw(){
   const q=(x,y)=>at(x,y).join(' ');
   const bend=(x1,y1,x2,y2)=>`C${q((x1+x2)/2,y1)} ${q((x1+x2)/2,y2)} ${q(x2,y2)}`;
   const c=first?'class="go1"':'';first=false;
-  const g=at(95,M),dot=(p,cl)=>{const a=at(p.x,p.y);return`<a class="n${cl}" href="#${p.id}" style="left:${a[0]}px;top:${a[1]}px;--x:${a[0]}px"><i></i><span>${two(p.s)}</span></a>`};
+  const g=at(95,M),dot=(p,cl)=>{const a=at(p.x,p.y);return`<a class="n${cl}" href="#${p.id}" style="left:${a[0]}px;top:${a[1]}px;--x:${a[0]}px"><i></i><span>${two(p.y===M&&p.s.replace?p.s.replace("|","<br>").replaceAll(", ",",<br>"):p.s)}</span></a>`};
   path.classList.toggle('v',v);path.style.setProperty('--nw',Math.min(112,w*.11-6)+'px');
   path.innerHTML=`<svg aria-hidden="true"><g fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round">`+
   B.map(b=>`<path ${c} pathLength="1" d="M${q(b.a,M)}${bend(b.a,M,b.b,b.y)}L${q(b.c,b.y)}${bend(b.c,b.y,b.d,M)}"/>`).join('')+
-  `<path ${c} pathLength="1" d="M${q(13,M)}L${q(92,M)}"/></g><path d="M${q(92,M)}L${g[0]} ${g[1]}" stroke="var(--hot)" stroke-width="5"/></svg>`+
+  `<path ${c} pathLength="1" d="M${q(12,M)}L${q(92,M)}"/></g><path d="M${q(92,M)}L${g[0]} ${g[1]}" stroke="var(--hot)" stroke-width="5"/></svg>`+
   (v?'':LANES.map(l=>`<span class="lane" style="top:${l[0]}%">${two(l[1])}</span>`).join(''))+
   [...W,...P].map(p=>dot(p,p.y<80?' up':' w')).join('')+dot({id:'experience',x:95,y:M,s:'AgentOps'},' g');
 }
