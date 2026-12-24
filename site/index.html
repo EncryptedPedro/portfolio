@@ -35,7 +35,7 @@ html[lang=en] [lang=pt],html[lang=pt] [lang=en]{display:none}
 
 <style>
 .hero{background:var(--hero);padding:10px max(5vw,16px) 40px}
-nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;background:var(--hero);padding:8px max(5vw,16px,(100vw - 1160px)/2)}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;background:var(--hero);padding:8px max(5vw,16px,(100% - 1160px)/2)}
 .links{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none}.links a{flex:none;border-block:3px solid transparent}.home{gap:7px}.links a[aria-current]{border-bottom-color:var(--hot)}
 @supports (animation-timeline:scroll()){nav::after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--hot);transform-origin:0 0;animation:read linear both;animation-timeline:scroll(root)}@keyframes read{from{transform:scaleX(0)}}}
 nav a{color:var(--ink);text-decoration:none;font-weight:500;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
