@@ -23,7 +23,6 @@ body=f'''<h1>Pedro Oliveira</h1>
 ("Contributed to the ice hockey manual and corrected errors in training material.","Contribuí para o manual de hóquei no gelo e corrigi erros no material de formação.")])}
 <h2>{t("Projects","Projetos")}</h2>
 <ul>
-{pr(t("CI/CD pipeline for my portfolio site","Pipeline CI/CD do meu site de portfólio"),"GitHub Actions, Cloudflare Pages",t("Checks and publishes every change automatically, built with Claude.","Verifica e publica cada alteração, feito com o Claude."))}
 {pr(t("AI agents and LLM fine-tuning","Agentes de IA e fine-tuning de LLMs"),"Python",t("Course labs on tool use, memory and routing between agents.","Laboratórios de curso sobre uso de ferramentas, memória e encaminhamento entre agentes."))}
 {pr("Create Quest","JavaScript",t("Browser game to gamify monotonous processes, built with Claude.","Jogo para gamification de processos monótonos, feito com o Claude."))}
 {pr(t("Emotion detector","Detetor de emoções"),"Python, Flask, Watson NLP",t("Web app that identifies the emotion in a sentence, with unit tests.","App web que identifica a emoção de uma frase, com testes unitários."))}
